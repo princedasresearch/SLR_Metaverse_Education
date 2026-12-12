@@ -30,3 +30,12 @@
 Push only: add a remote, for example
 `git remote add origin <https-url-of-an-existing-empty-GitHub-repository>` then `git push -u origin main`.
 The single missing detail is that repository URL (with credentials already available in this machine's Git configuration).
+
+## IRR files in the repository (addendum, all tracked in Git; nothing withheld)
+All 44 files under `07_IRR/` are committed, with the same bytes as on disk (hashes re-verified; see below). New: `07_IRR/README.md`. Groups:
+- **Inputs and provenance:** `IRR_Project/Original_Inputs/` (Plan, Coder 1, Coder 2 blind sheet), `IRR_Project/Normalized_Working/` (normalized Coder 2 copy and normalization log), `IRR_Project/Decision_Logs/IRR_Decision_Confirmation_v4_input.xlsx`, legacy copies in `07_IRR/Input/` and `07_IRR/Output/`.
+- **Statistical outputs:** `IRR_Project/Results/` (`IRR_Results_Preconsensus.xlsx` with Cohen/weighted kappa, per-label, bootstrap CI, agreement, exclusion, S49 sensitivity and reproducibility sheets; `IRR_Results_Addendum.xlsx`; `results.json`); scripts in `IRR_Project/Analysis/`.
+- **Verification:** `Results/IRR_Verification.json`, `Reports/IRR_Report_Preconsensus.docx`, `Manifests/` (original and final SHA256 inventories, `IRR_Manifest.txt`), `07_IRR/IRR_Project_Package.zip` and its `.sha256.txt`.
+- **Decisions and closure:** `Reports/IRR_Final_Closure_Report.docx`, `Reports/IRR_Closure_Addendum.docx`, `Reports/IRR_Final_Closure_Addendum.docx`, `Decision_Logs/` (final closure log, decision log, codebook clarification log, `Archive/`), `Disagreement_Resolution/` (consensus columns blank), `07_IRR/FINAL_IRR_ARCHIVE_INDEX.md`.
+- **Withheld:** none. Confidentiality of the coder sheets was not flagged; the repository scan found no personal data. Deleted Round 2 files cannot be uploaded.
+- **Remote status:** not pushed (no remote). Remote presence of the IRR files could not be confirmed and is not claimed.
