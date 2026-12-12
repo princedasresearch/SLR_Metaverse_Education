@@ -42,3 +42,15 @@ All 44 files under `07_IRR/` are committed, with the same bytes as on disk (hash
 
 ## Correction recorded after the first commits
 The first commit (`9a20f04`) stored 39 text files with converted line endings, so their committed bytes differed from the on-disk bytes that the recorded checksums refer to. Commit `8a85f5a` re-stored them byte-exact (`.gitattributes` `* -text`). At that commit all 193 tracked files equal their on-disk bytes, the 33-file IRR closure inventory matches 33/33, the 19-file release inventory 19/19, and the original ZIP matches its checksum file. Commits so far: `9a20f04` (release), `398d592` (report), `c1e335f` (IRR README), `8a85f5a` (byte-exact fix), plus the commit holding this note. Still not pushed (no remote). Remote verification of IRR files cannot be performed until a remote exists.
+
+## GitHub publication (verified 2026-12-12)
+| Item | Value |
+|---|---|
+| Repository | https://github.com/princedasresearch/SLR_Metaverse_Education |
+| Branch | `main` (tracks `origin/main`) |
+| Remote's earlier commit | `d97550e` ("Initial project structure for Metaverse Education SLR"), preserved as an ancestor |
+| Integration | normal merge (`--allow-unrelated-histories -s ours`) of `d97550e` into local `main`; merge commit `fb7d701141f6ce8c5cac5b9167c9805a8b09df1f`; resulting tree identical to local commit `f4346b9` (0 differing files). The skeleton's 25 files (three empty Excel templates, empty markdown files, `.gitkeep` placeholders) are not in the current tree and remain recoverable from `d97550e`. |
+| Push | normal fast-forward push `d97550e..fb7d701`; no force, no history rewrite |
+| Verified from a fresh clone | remote `main` = `fb7d701`; 193 tracked files on remote = 193 local, same list, identical bytes; 45 IRR files present; IRR closure inventory 33/33, release inventory 19/19; original IRR ZIP SHA256 `2b835c80b20ea764...` matches its checksum file; final workbook byte-identical to `PartA_Verified_v1` (SHA256 `30614465865e5410...`); no PDFs, secret patterns or e-mail strings; no skeleton paths in the tree |
+| Not verified | the checks above ran on a clone made after the push, not through GitHub's web interface |
+| This note | committed afterwards as a normal commit on top of `fb7d701` and pushed the same way |
