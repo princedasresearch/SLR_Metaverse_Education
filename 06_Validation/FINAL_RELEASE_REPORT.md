@@ -7,7 +7,7 @@
 | Final dataset | `01_Data/03_Final/SLR_Master_Workbook_FINAL_v1.0.xlsx` |
 | SHA256 | `30614465865e54101b737bc4dc59e8061ac3964155d8827d6cd15ba2a42f1bd5` (byte-identical to `PartA_Verified_v1`, checked by direct byte comparison) |
 | Coding export | `01_Data/03_Final/SLR_Coding_Data_FINAL.csv`, SHA256 `b60c99034391a3f66f26ef67c442b7c65a64c4d9baffa118efede87c877bf030`; 175 rows; 8,925 non-formula cells matched the workbook, 0 differences; the four formula-derived columns hold Python-recomputed values (see `FINAL_DATASET_STATUS.md`) |
-| Release commit | `9a20f04833be29f6972b5cacf7ddedb20fba3657` — "Finalize SLR-Metaverse research archive v1.0" |
+| Release commit | `d57842d8d4a29e70a05f08bd848d2a4619431cf8` — "Finalize SLR-Metaverse research archive v1.0" |
 | Branch | `main` |
 | Remote | **none configured** |
 | Push status | **NOT PUSHED.** The directory was not a Git repository; I initialised it locally. No remote URL was supplied, and the GitHub CLI (`gh`) is not installed, so no repository could be created or pushed to. No push was attempted, none is claimed. |
@@ -41,16 +41,19 @@ All 44 files under `07_IRR/` are committed, with the same bytes as on disk (hash
 - **Remote status:** not pushed (no remote). Remote presence of the IRR files could not be confirmed and is not claimed.
 
 ## Correction recorded after the first commits
-The first commit (`9a20f04`) stored 39 text files with converted line endings, so their committed bytes differed from the on-disk bytes that the recorded checksums refer to. Commit `8a85f5a` re-stored them byte-exact (`.gitattributes` `* -text`). At that commit all 193 tracked files equal their on-disk bytes, the 33-file IRR closure inventory matches 33/33, the 19-file release inventory 19/19, and the original ZIP matches its checksum file. Commits so far: `9a20f04` (release), `398d592` (report), `c1e335f` (IRR README), `8a85f5a` (byte-exact fix), plus the commit holding this note. Still not pushed (no remote). Remote verification of IRR files cannot be performed until a remote exists.
+The first commit (`d57842d`) stored 39 text files with converted line endings, so their committed bytes differed from the on-disk bytes that the recorded checksums refer to. Commit `38b610c` re-stored them byte-exact (`.gitattributes` `* -text`). At that commit all 193 tracked files equal their on-disk bytes, the 33-file IRR closure inventory matches 33/33, the 19-file release inventory 19/19, and the original ZIP matches its checksum file. Commits so far: `d57842d` (release), `675b44e` (report), `3dc4d82` (IRR README), `38b610c` (byte-exact fix), plus the commit holding this note. Still not pushed (no remote). Remote verification of IRR files cannot be performed until a remote exists.
 
 ## GitHub publication (verified 2026-12-12)
 | Item | Value |
 |---|---|
 | Repository | https://github.com/princedasresearch/SLR_Metaverse_Education |
 | Branch | `main` (tracks `origin/main`) |
-| Remote's earlier commit | `d97550e` ("Initial project structure for Metaverse Education SLR"), preserved as an ancestor |
-| Integration | normal merge (`--allow-unrelated-histories -s ours`) of `d97550e` into local `main`; merge commit `fb7d701141f6ce8c5cac5b9167c9805a8b09df1f`; resulting tree identical to local commit `f4346b9` (0 differing files). The skeleton's 25 files (three empty Excel templates, empty markdown files, `.gitkeep` placeholders) are not in the current tree and remain recoverable from `d97550e`. |
-| Push | normal fast-forward push `d97550e..fb7d701`; no force, no history rewrite |
-| Verified from a fresh clone | remote `main` = `fb7d701`; 193 tracked files on remote = 193 local, same list, identical bytes; 45 IRR files present; IRR closure inventory 33/33, release inventory 19/19; original IRR ZIP SHA256 `2b835c80b20ea764...` matches its checksum file; final workbook byte-identical to `PartA_Verified_v1` (SHA256 `30614465865e5410...`); no PDFs, secret patterns or e-mail strings; no skeleton paths in the tree |
+| Remote's earlier commit | `6f507af` ("Initial project structure for Metaverse Education SLR"), preserved as an ancestor |
+| Integration | normal merge (`--allow-unrelated-histories -s ours`) of `6f507af` into local `main`; merge commit `c76411d5b88e580e3391cc5d4fa074067fa80aca`; resulting tree identical to local commit `c054a9e` (0 differing files). The skeleton's 25 files (three empty Excel templates, empty markdown files, `.gitkeep` placeholders) are not in the current tree and remain recoverable from `6f507af`. |
+| Push | normal fast-forward push `6f507af..c76411d`; no force, no history rewrite |
+| Verified from a fresh clone | remote `main` = `c76411d`; 193 tracked files on remote = 193 local, same list, identical bytes; 45 IRR files present; IRR closure inventory 33/33, release inventory 19/19; original IRR ZIP SHA256 `2b835c80b20ea764...` matches its checksum file; final workbook byte-identical to `PartA_Verified_v1` (SHA256 `30614465865e5410...`); no PDFs, secret patterns or e-mail strings; no skeleton paths in the tree |
 | Not verified | the checks above ran on a clone made after the push, not through GitHub's web interface |
-| This note | committed afterwards as a normal commit on top of `fb7d701` and pushed the same way |
+| This note | committed afterwards as a normal commit on top of `c76411d` and pushed the same way |
+
+## History rewrite (2026-12-12, approved by the researcher)
+All commits were rewritten so that author and committer are the single account `princedasresearch`, and AI co-author trailers were removed. File contents are unchanged (tree identical before and after). Every commit hash changed; the hashes above are the new ones. `main` was updated with `--force-with-lease`, which supersedes the earlier statements that no history was rewritten. The initial skeleton commit remains an ancestor under its new hash. A bundle of the previous history is kept outside the repository. AI assistance was used in preparing this repository; disclose it in the manuscript as the target journal requires.
