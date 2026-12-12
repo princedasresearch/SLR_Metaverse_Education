@@ -1,0 +1,364 @@
+{
+ "rows_checked": 51,
+ "mismatches": 0,
+ "details": [
+  {
+   "row": "R001",
+   "item": "Study_Role [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=36 kappa=1.0 CI=(1.0,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R002",
+   "item": "Limitation_Theme: Deployment-cost-infrastructure [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=0.9138 CI=(0.7,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R003",
+   "item": "Limitation_Theme: Ethics-governance-access [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=0.8911 CI=(0.6202,1.0) valid=1997 undef=3"
+  },
+  {
+   "row": "R004",
+   "item": "Limitation_Theme: Evaluation-design [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=0.8 CI=(0.55,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R005",
+   "item": "Limitation_Theme: Human-factors-usability",
+   "kind": "sparse pct",
+   "match": true,
+   "note": ""
+  },
+  {
+   "row": "R006",
+   "item": "Limitation_Theme: Not-reported [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=1.0 CI=(1.0,1.0) valid=1999 undef=1"
+  },
+  {
+   "row": "R007",
+   "item": "Limitation_Theme: Pedagogical-design-content",
+   "kind": "sparse pct",
+   "match": true,
+   "note": ""
+  },
+  {
+   "row": "R008",
+   "item": "Limitation_Theme: Review-method [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=1.0 CI=(1.0,1.0) valid=1996 undef=4"
+  },
+  {
+   "row": "R009",
+   "item": "Limitation_Theme: Sample-generalizability [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=1.0 CI=(1.0,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R010",
+   "item": "Limitation_Theme: Technical-performance-capability [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=0.9043 CI=(0.6526,1.0) valid=1999 undef=1"
+  },
+  {
+   "row": "R011",
+   "item": "Future_Theme: Deployment-integration-standards [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=1.0 CI=(1.0,1.0) valid=1999 undef=1"
+  },
+  {
+   "row": "R012",
+   "item": "Future_Theme: Ethics-governance-inclusion [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=0.8177 CI=(0.5777,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R013",
+   "item": "Future_Theme: Evaluation-expansion [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=0.9394 CI=(0.8016,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R014",
+   "item": "Future_Theme: Not-reported [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=1.0 CI=(1.0,1.0) valid=1898 undef=102"
+  },
+  {
+   "row": "R015",
+   "item": "Future_Theme: Pedagogical-design [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=0.8472 CI=(0.5926,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R016",
+   "item": "Future_Theme: Review-and-theory-development",
+   "kind": "sparse pct",
+   "match": true,
+   "note": ""
+  },
+  {
+   "row": "R017",
+   "item": "Future_Theme: Scope-extension [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=0.9302 CI=(0.7648,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R018",
+   "item": "Future_Theme: Technical-enhancement [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=33 kappa=0.9374 CI=(0.7925,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R019",
+   "item": "Evidence_Grade [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=18 kappa=1.0 CI=(1.0,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R020",
+   "item": "Capability_Evidence [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=17 kappa=1.0 CI=(1.0,1.0) valid=1926 undef=74"
+  },
+  {
+   "row": "R021",
+   "item": "Closed_Loop [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=17 kappa=1.0 CI=(1.0,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R022",
+   "item": "Agentic_Level [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=17 kappa=1.0 CI=(1.0,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R023",
+   "item": "Multimodal [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=19 kappa=0.8766 CI=(0.5778,1.0) valid=1999 undef=1"
+  },
+  {
+   "row": "R024",
+   "item": "Multimodal [companion]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=18 kappa=1.0 CI=(1.0,1.0) valid=1993 undef=7"
+  },
+  {
+   "row": "R025",
+   "item": "Theory_Grounding [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=18 kappa=1.0 CI=(1.0,1.0) valid=1998 undef=2"
+  },
+  {
+   "row": "R026",
+   "item": "Claim_Supported [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=19 kappa=0.8486 CI=(0.6122,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R027",
+   "item": "Eval_Design [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=18 kappa=1.0 CI=(1.0,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R028",
+   "item": "Comparison_Type [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=18 kappa=0.8494 CI=(0.6218,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R029",
+   "item": "Domain [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=18 kappa=0.9321 CI=(0.7759,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R030",
+   "item": "Edu_Level [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=19 kappa=0.8889 CI=(0.6667,1.0) valid=1997 undef=3"
+  },
+  {
+   "row": "R031",
+   "item": "Edu_Level [companion]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=18 kappa=1.0 CI=(1.0,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R032",
+   "item": "Arch_Pattern [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=18 kappa=0.8642 CI=(0.6651,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R033",
+   "item": "Arch_Pattern [companion]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=17 kappa=0.927 CI=(0.7692,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R034",
+   "item": "Instructional_Role [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=19 kappa=0.8031 CI=(0.5086,1.0) valid=1999 undef=1"
+  },
+  {
+   "row": "R035",
+   "item": "Instructional_Role [companion]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=18 kappa=0.8861 CI=(0.5909,1.0) valid=1999 undef=1"
+  },
+  {
+   "row": "R036",
+   "item": "GenAI_Type: LLM-text [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=16 kappa=1.0 CI=(1.0,1.0) valid=1997 undef=3"
+  },
+  {
+   "row": "R037",
+   "item": "GenAI_Type: Speech-synthesis [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=16 kappa=1.0 CI=(1.0,1.0) valid=1977 undef=23"
+  },
+  {
+   "row": "R038",
+   "item": "GenAI_Type: None [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=16 kappa=1.0 CI=(1.0,1.0) valid=1996 undef=4"
+  },
+  {
+   "row": "R039",
+   "item": "Eval_Type: Usability-perception [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=18 kappa=0.6087 CI=(0.0,1.0) valid=1980 undef=20"
+  },
+  {
+   "row": "R040",
+   "item": "Eval_Type: Qualitative [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=18 kappa=0.6087 CI=(0.087,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R041",
+   "item": "Eval_Type: Technical [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=18 kappa=0.7692 CI=(0.4444,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R042",
+   "item": "Eval_Type: Learning-outcome [primary]",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "n=18 kappa=0.88 CI=(0.5714,1.0) valid=2000 undef=0"
+  },
+  {
+   "row": "R043",
+   "item": "Q1_Aim",
+   "kind": "pct-only",
+   "match": true,
+   "note": ""
+  },
+  {
+   "row": "R044",
+   "item": "Q2_Sample",
+   "kind": "pct-only",
+   "match": true,
+   "note": ""
+  },
+  {
+   "row": "R045",
+   "item": "Q3_Instrument",
+   "kind": "pct-only",
+   "match": true,
+   "note": ""
+  },
+  {
+   "row": "R046",
+   "item": "Q4_Comparison",
+   "kind": "pct-only",
+   "match": true,
+   "note": ""
+  },
+  {
+   "row": "R047",
+   "item": "Q5_Limitations",
+   "kind": "pct-only",
+   "match": true,
+   "note": ""
+  },
+  {
+   "row": "SENS",
+   "item": "S49 sensitivity Mentioned",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "kappa=0.7568"
+  },
+  {
+   "row": "SENS",
+   "item": "S49 sensitivity Implemented",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "kappa=0.8615"
+  },
+  {
+   "row": "SENS",
+   "item": "S49 sensitivity Technically-validated",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "kappa=1.0"
+  },
+  {
+   "row": "SENS",
+   "item": "S49 sensitivity User-tested",
+   "kind": "kappa+bootstrap",
+   "match": true,
+   "note": "kappa=0.8235"
+  }
+ ],
+ "implementation": "scikit-learn cohen_kappa_score + independent pair selection + plain-loop bootstrap"
+}

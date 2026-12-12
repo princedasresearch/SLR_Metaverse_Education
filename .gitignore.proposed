@@ -1,0 +1,8 @@
+.claude/
+__pycache__/
+*.pyc
+~$*
+*.tmp
+*.pdf
+!IEEE_access_Template/**/*.pdf
+scratch/

@@ -1,0 +1,12 @@
+# full-text PDFs are not redistributed
+*.pdf
+# editor and OS temp files
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+# local tooling
+.claude/
+scratch/

@@ -1,0 +1,156 @@
+IRR PRE-CONSENSUS ANALYSIS MANIFEST
+Generated: 2026-12-12T06:16:06+00:00 UTC
+
+== INPUTS (project copies; originals in 07_IRR/Input unchanged) ==
+IRR_Plan_36.xlsx
+  path:   D:\Metaverse\SLR_Metaverse_Project\07_IRR\IRR_Project\Original_Inputs\IRR_Plan_36.xlsx
+  MD5:    89931a4ccd53b37cc8e638f8cb96b451
+  SHA256: a52a2cb5edc61f4c29d97fe9eb3d9707819045050a67f8fe7ba8fcaefe2daba4
+  expected MD5 check: PASS
+IRR_Coder1_Sheet_36.xlsx
+  path:   D:\Metaverse\SLR_Metaverse_Project\07_IRR\IRR_Project\Original_Inputs\IRR_Coder1_Sheet_36.xlsx
+  MD5:    51cb9022f17b2ccb50d0812228e8e798
+  SHA256: eacabbc203827a8c9d4accf4be3e0be1296378b4402f8a7750026de4c4096864
+  expected MD5 check: PASS
+IRR_Coder2_Blind_Sheet_36.xlsx
+  path:   D:\Metaverse\SLR_Metaverse_Project\07_IRR\IRR_Project\Original_Inputs\IRR_Coder2_Blind_Sheet_36.xlsx
+  MD5:    90274c08a4143658440767ee5d3e0fea
+  SHA256: 01c8cd43741ecf054301da8af45450b3b15d6174a816439b4a2dbc29340e6067
+  expected MD5 check: PASS
+IRR_Coder2_Blind_Sheet_36_Normalized.xlsx
+  path:   D:\Metaverse\SLR_Metaverse_Project\07_IRR\IRR_Project\Normalized_Working\IRR_Coder2_Blind_Sheet_36_Normalized.xlsx
+  MD5:    808d718dc1510cfd63ef6008709f1486
+  SHA256: b08100e001dbc2775315537be573514a62553940de88a31e17eef11f5ecddcb8
+  expected MD5 check: PASS
+IRR_Coder2_Normalization_Log.xlsx
+  path:   D:\Metaverse\SLR_Metaverse_Project\07_IRR\IRR_Project\Normalized_Working\IRR_Coder2_Normalization_Log.xlsx
+  MD5:    3e36dde7aac4cc0a540e173f4969a81b
+  SHA256: f33d6dc1d7e48172e75179b6ccfaa8fb1d39161d5206b6dd301eb27972e42093
+  expected MD5 check: n/a
+IRR_Decision_Confirmation (v4 input)
+  path:   D:\Metaverse\SLR_Metaverse_Project\07_IRR\IRR_Project\Decision_Logs\IRR_Decision_Confirmation_v4_input.xlsx
+  MD5:    cf4935eab9d5f2e737a72303a87cf4e6
+  SHA256: d677412f0f9a43eb14b7cb233e42ead24cef36fc630d4124cdbc2b2d3059d316
+  expected MD5 check: n/a
+
+== NORMALIZATION ==
+Coder 2 working copy: leading newline characters removed from 30 cells in 20 papers; no other change (no mapping, no label correction). Verified against the log; formatting differences: 0.
+Checks:
+  Source Input/IRR_Plan_36.xlsx identical to project copy: PASS
+  Source Input/IRR_Coder1_Sheet_36.xlsx identical to project copy: PASS
+  Source Input/IRR_Coder2_Blind_Sheet_36.xlsx identical to project copy: PASS
+  Same worksheet names/order in original and normalized Coder 2: PASS
+  Cells compared across all worksheets: 1667
+  Content differences (original vs normalized): 30
+  Formatting differences (font/fill/alignment/number format/column width): 0
+  Rows in normalization log: 30
+  All normalization-log entries match actual original/normalized differences (30 cells): PASS
+  Unique papers affected by normalization: 20
+  No content difference outside the 30 logged cells: PASS
+  Formatting preserved: PASS
+
+== SAMPLE ==
+36 papers: 19 Primary, 12 Secondary, 5 Conceptual. Tier B n = 19 (papers both coders code as Primary). Sample unchanged.
+
+== STATISTICAL PARAMETERS ==
+Cohen's kappa; linear-weighted kappa (fixed Plan scales); per-label yes/no kappa; % agreement. Bootstrap: 2,000 paired percentile replicates; 95% CI (2.5th/97.5th percentile of valid replicates); seed 2026 combined per statistic via SeedSequence([2026, crc32(statistic key)]). Undefined kappa never reported as 1.000. Stability thresholds: <=10% / >10-20% / >20% undefined.
+
+== EXCLUSION RULES ==
+Decision 7: S49 excluded from GenAI_Type, Capability_Evidence, Arch_Pattern, Domain, Theory_Grounding, Eval_Type, Eval_Design, Comparison_Type. Theme pairs of S49, S64, C28 excluded (n=33). Invalid/non-codebook labels not mapped; affected pairs left out of that variable's kappa. N/A pairs: ordinal -> excluded from weighted kappa; nominal -> literal N/A kept in primary, removed in companion; multi-label per-label -> left out.
+Exclusion register entries: 26
+
+== SOFTWARE ==
+Python: 3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]
+numpy 2.4.6; openpyxl 3.1.5; python-docx 1.2.0
+Platform: Windows-11-10.0.26300-SP0
+scikit-learn 1.9.0 (verification only)
+Analysis run (UTC): 2026-12-12T06:14:20+00:00
+
+== PDFs consulted for applicability (read-only; text layer extracted in this session) ==
+S92: C:/Users/HP/Downloads/All-Papers/Supporting/S92.pdf
+  SHA256: ef07e3599787c9cb7db999e9cb9ba2dd1a89f2820148d1bd6aaea933cda56a62
+C20: C:/Users/HP/Downloads/All-Papers/Core/C20.pdf
+  SHA256: 810288d26d2ff005a597af66c12bce6f08f3ce6da067bdd2087ce30c58f802c4
+S49: C:/Users/HP/Downloads/All-Papers/Supporting/S49.pdf
+  SHA256: 0e18488842da5318359766044d36f4a6f12cebf605e0d83470522898ce22f10e
+
+== VERIFICATION ==
+IRR_Verify.py: 51 rows re-computed independently (scikit-learn + independent pair selection + plain-loop bootstrap); mismatches: 0
+
+== SUMMARY COUNTS ==
+records: 47
+primary_records: 43
+companion_records: 4
+weighted: 4
+cohen_nominal_variable: 10
+per_label_kappa: 21
+pct_only_sparse: 3
+pct_only_plan: 5
+undefined_kappa: 0
+total_undefined_reps: 251
+total_requested_reps: 78000
+rows_with_undefined_reps: 17
+exclusions: 26
+
+== UNRESOLVED LIMITATIONS ==
+- Arch_Pattern and Instructional_Role maps are used exactly as in the Plan ('Proposed groups'); the Plan does not state researcher approval of its design (e.g. Pedagogical-framework grouped with Service-platform-architecture).
+- Prior exposure of Coder 2 to the earlier 18-paper sample is unconfirmed; blinding cannot be claimed as complete.
+- Cause of the 79/78 vs 75 sampling-frame difference unresolved.
+- Raw-record treatment of non-codebook pairs (Q3).
+- Authorisation of a supplementary literal-N/A nominal analysis for ordinal variables.
+- Invalid Coder 2 labels (Nio, Non-agentic, Non-generative-AI, Single-group in Comparison_Type) await Coder 2 confirmation or researcher ruling; no mapping applied.
+- Earlier ChatGPT-generated preliminary files were not supplied to this analysis and were not used.
+- Consensus discussion has not taken place; no consensus values exist.
+
+== OUTPUT INVENTORY (SHA256 in Manifests/SHA256_inventory.txt) ==
+Results/IRR_Results_Preconsensus.xlsx
+  SHA256: 863a9b22ea4da8c4c801d9cef685666899d8180ecea62ad6566a40d4b691b6c3
+  MD5: 4a5f5e9c270fab1b1ee3848576d7da9f
+Results/results.json
+  SHA256: c6009e2cc75bdf56460fc25174bdd3a4a159d632e5bdc478b7d1b28ba4101c15
+  MD5: e5e5e06064786e30c23e45a722443677
+Results/IRR_Verification.json
+  SHA256: eb5dc6a0aaf7dd6ad1a95b7930c987afd17d57fc15f749c53ff11b7a43b965eb
+  MD5: 5cc6907b807083ed229f32edca99d8df
+Reports/IRR_Report_Preconsensus.docx
+  SHA256: 86d61ccfc6b8a3d2e9586c77fad66c8e190d39620412c6a194749a89721ebce6
+  MD5: 281349f2f9dec89f5bec69767aefe29f
+Analysis/IRR_Analysis.py
+  SHA256: d884591c2a99c5f44f8e346e37ae154134519115389eafea2bdeb8b647356dae
+  MD5: 991c40f977344c65563f72a772330c47
+Analysis/IRR_Verify.py
+  SHA256: 35e2792d6c253515587a66f6b611d9554fd359ed56e8cbdf6c8130b681267ceb
+  MD5: fcd5cc711023bc4679af448db3a3c01d
+Analysis/IRR_Package_Builder.py
+  SHA256: f6dad41a9ae4acdf5d892b40352d55f97b18c10745987309006c4af2b8532fd6
+  MD5: a79a75d885aa879add62ff8d8ead1854
+Disagreement_Resolution/IRR_Disagreement_Resolution.xlsx
+  SHA256: 3203d0f177fa43780e37acfe171f594fda4a1b4f51dc4c15f9eb64e9bad2a6b8
+  MD5: 9c789968ea46eb65479bf2bab07b9dd4
+Decision_Logs/IRR_Decision_Log.xlsx
+  SHA256: 22ada1dfa6428d36aeefa74d9d55f963cb1025233f3aa2be65476503cfed6de4
+  MD5: 05298023cffcad12ef7d18aa2c5fafa4
+Decision_Logs/Codebook_Clarification_Log.xlsx
+  SHA256: 3c2621ca90439f5968444c482f34e87f43be739b24220f00825c0f9a38a6b697
+  MD5: d08a00a8428db92f616ce39b1b2aefb7
+Manifests/IRR_Manifest.txt (this file)
+Manifests/SHA256_inventory.txt
+
+== CLOSURE UPDATE == (2026-12-12)
+Baseline files unchanged by closure (SHA256 before = after): YES
+  Results/IRR_Results_Preconsensus.xlsx: 863a9b22ea4da8c4c801d9cef685666899d8180ecea62ad6566a40d4b691b6c3
+  Results/results.json: c6009e2cc75bdf56460fc25174bdd3a4a159d632e5bdc478b7d1b28ba4101c15
+  Results/IRR_Verification.json: eb5dc6a0aaf7dd6ad1a95b7930c987afd17d57fc15f749c53ff11b7a43b965eb
+  Reports/IRR_Report_Preconsensus.docx: 86d61ccfc6b8a3d2e9586c77fad66c8e190d39620412c6a194749a89721ebce6
+  Analysis/IRR_Analysis.py: d884591c2a99c5f44f8e346e37ae154134519115389eafea2bdeb8b647356dae
+  Analysis/IRR_Verify.py: 35e2792d6c253515587a66f6b611d9554fd359ed56e8cbdf6c8130b681267ceb
+  Analysis/IRR_Package_Builder.py: f6dad41a9ae4acdf5d892b40352d55f97b18c10745987309006c4af2b8532fd6
+  Disagreement_Resolution/IRR_Disagreement_Resolution.xlsx: 3203d0f177fa43780e37acfe171f594fda4a1b4f51dc4c15f9eb64e9bad2a6b8
+  Original_Inputs/IRR_Plan_36.xlsx: a52a2cb5edc61f4c29d97fe9eb3d9707819045050a67f8fe7ba8fcaefe2daba4
+  Original_Inputs/IRR_Coder1_Sheet_36.xlsx: eacabbc203827a8c9d4accf4be3e0be1296378b4402f8a7750026de4c4096864
+  Original_Inputs/IRR_Coder2_Blind_Sheet_36.xlsx: 01c8cd43741ecf054301da8af45450b3b15d6174a816439b4a2dbc29340e6067
+  Normalized_Working/IRR_Coder2_Blind_Sheet_36_Normalized.xlsx: b08100e001dbc2775315537be573514a62553940de88a31e17eef11f5ecddcb8
+  Normalized_Working/IRR_Coder2_Normalization_Log.xlsx: f33d6dc1d7e48172e75179b6ccfaa8fb1d39161d5206b6dd301eb27972e42093
+New in closure: Results/IRR_Results_Addendum.xlsx, Reports/IRR_Closure_Addendum.docx, Remediation/IRR_Rule9_Remediation_Plan.docx, Analysis/IRR_Closure.py;
+Updated: Decision_Logs/IRR_Decision_Log.xlsx, Decision_Logs/Codebook_Clarification_Log.xlsx (v1 copies in Decision_Logs/Archive/); Manifests/IRR_Manifest.txt (this file).
+No kappa or CI recomputed during closure. Literal raw agreement and descriptive frame counts are the only new numbers.

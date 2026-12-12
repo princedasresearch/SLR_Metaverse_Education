@@ -1,0 +1,4563 @@
+{
+ "integrity": {
+  "files": [
+   {
+    "file": "IRR_Plan_36.xlsx",
+    "path": "D:\\Metaverse\\SLR_Metaverse_Project\\07_IRR\\IRR_Project\\Original_Inputs\\IRR_Plan_36.xlsx",
+    "md5": "89931a4ccd53b37cc8e638f8cb96b451",
+    "sha256": "a52a2cb5edc61f4c29d97fe9eb3d9707819045050a67f8fe7ba8fcaefe2daba4",
+    "expected_md5": "89931a4ccd53b37cc8e638f8cb96b451",
+    "match": "PASS"
+   },
+   {
+    "file": "IRR_Coder1_Sheet_36.xlsx",
+    "path": "D:\\Metaverse\\SLR_Metaverse_Project\\07_IRR\\IRR_Project\\Original_Inputs\\IRR_Coder1_Sheet_36.xlsx",
+    "md5": "51cb9022f17b2ccb50d0812228e8e798",
+    "sha256": "eacabbc203827a8c9d4accf4be3e0be1296378b4402f8a7750026de4c4096864",
+    "expected_md5": "51cb9022f17b2ccb50d0812228e8e798",
+    "match": "PASS"
+   },
+   {
+    "file": "IRR_Coder2_Blind_Sheet_36.xlsx",
+    "path": "D:\\Metaverse\\SLR_Metaverse_Project\\07_IRR\\IRR_Project\\Original_Inputs\\IRR_Coder2_Blind_Sheet_36.xlsx",
+    "md5": "90274c08a4143658440767ee5d3e0fea",
+    "sha256": "01c8cd43741ecf054301da8af45450b3b15d6174a816439b4a2dbc29340e6067",
+    "expected_md5": "90274c08a4143658440767ee5d3e0fea",
+    "match": "PASS"
+   },
+   {
+    "file": "IRR_Coder2_Blind_Sheet_36_Normalized.xlsx",
+    "path": "D:\\Metaverse\\SLR_Metaverse_Project\\07_IRR\\IRR_Project\\Normalized_Working\\IRR_Coder2_Blind_Sheet_36_Normalized.xlsx",
+    "md5": "808d718dc1510cfd63ef6008709f1486",
+    "sha256": "b08100e001dbc2775315537be573514a62553940de88a31e17eef11f5ecddcb8",
+    "expected_md5": "808d718dc1510cfd63ef6008709f1486",
+    "match": "PASS"
+   },
+   {
+    "file": "IRR_Coder2_Normalization_Log.xlsx",
+    "path": "D:\\Metaverse\\SLR_Metaverse_Project\\07_IRR\\IRR_Project\\Normalized_Working\\IRR_Coder2_Normalization_Log.xlsx",
+    "md5": "3e36dde7aac4cc0a540e173f4969a81b",
+    "sha256": "f33d6dc1d7e48172e75179b6ccfaa8fb1d39161d5206b6dd301eb27972e42093",
+    "expected_md5": "",
+    "match": "n/a"
+   },
+   {
+    "file": "IRR_Decision_Confirmation (v4 input)",
+    "path": "D:\\Metaverse\\SLR_Metaverse_Project\\07_IRR\\IRR_Project\\Decision_Logs\\IRR_Decision_Confirmation_v4_input.xlsx",
+    "md5": "cf4935eab9d5f2e737a72303a87cf4e6",
+    "sha256": "d677412f0f9a43eb14b7cb233e42ead24cef36fc630d4124cdbc2b2d3059d316",
+    "expected_md5": "",
+    "match": "n/a"
+   }
+  ],
+  "checks": [
+   [
+    "Source Input/IRR_Plan_36.xlsx identical to project copy",
+    "PASS"
+   ],
+   [
+    "Source Input/IRR_Coder1_Sheet_36.xlsx identical to project copy",
+    "PASS"
+   ],
+   [
+    "Source Input/IRR_Coder2_Blind_Sheet_36.xlsx identical to project copy",
+    "PASS"
+   ],
+   [
+    "Same worksheet names/order in original and normalized Coder 2",
+    "PASS"
+   ],
+   [
+    "Cells compared across all worksheets",
+    "1667"
+   ],
+   [
+    "Content differences (original vs normalized)",
+    "30"
+   ],
+   [
+    "Formatting differences (font/fill/alignment/number format/column width)",
+    "0"
+   ],
+   [
+    "Rows in normalization log",
+    "30"
+   ],
+   [
+    "All normalization-log entries match actual original/normalized differences (30 cells)",
+    "PASS"
+   ],
+   [
+    "Unique papers affected by normalization",
+    "20"
+   ],
+   [
+    "No content difference outside the 30 logged cells",
+    "PASS"
+   ],
+   [
+    "Formatting preserved",
+    "PASS"
+   ]
+  ],
+  "norm_rows": [
+   {
+    "log_id": "N01",
+    "paper_id": "C79",
+    "column": "Agentic_Level",
+    "cell": "K3",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N02",
+    "paper_id": "C20",
+    "column": "Arch_Pattern",
+    "cell": "M5",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N03",
+    "paper_id": "C20",
+    "column": "Domain",
+    "cell": "P5",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N04",
+    "paper_id": "C20",
+    "column": "Edu_Level",
+    "cell": "Q5",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N05",
+    "paper_id": "C20",
+    "column": "Comparison_Type",
+    "cell": "U5",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N06",
+    "paper_id": "C39",
+    "column": "Future_Theme",
+    "cell": "H7",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N07",
+    "paper_id": "S78",
+    "column": "Limitation_Theme",
+    "cell": "G8",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N08",
+    "paper_id": "S78",
+    "column": "Future_Theme",
+    "cell": "H8",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N09",
+    "paper_id": "S49",
+    "column": "Agentic_Level",
+    "cell": "K9",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N10",
+    "paper_id": "C30",
+    "column": "Future_Theme",
+    "cell": "H11",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N11",
+    "paper_id": "C81",
+    "column": "Agentic_Level",
+    "cell": "K13",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N12",
+    "paper_id": "C64",
+    "column": "Limitation_Theme",
+    "cell": "G14",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N13",
+    "paper_id": "C82",
+    "column": "GenAI_Type",
+    "cell": "I15",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N14",
+    "paper_id": "C82",
+    "column": "Agentic_Level",
+    "cell": "K15",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N15",
+    "paper_id": "S64",
+    "column": "Limitation_Theme",
+    "cell": "G16",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N16",
+    "paper_id": "S64",
+    "column": "Future_Theme",
+    "cell": "H16",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N17",
+    "paper_id": "C10",
+    "column": "Edu_Level",
+    "cell": "Q19",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N18",
+    "paper_id": "C10",
+    "column": "Theory_Grounding",
+    "cell": "R19",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N19",
+    "paper_id": "C10",
+    "column": "Claim_Supported",
+    "cell": "V19",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N20",
+    "paper_id": "C2",
+    "column": "Future_Theme",
+    "cell": "H20",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N21",
+    "paper_id": "C28",
+    "column": "Future_Theme",
+    "cell": "H21",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N22",
+    "paper_id": "S92",
+    "column": "Instructional_Role",
+    "cell": "O22",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N23",
+    "paper_id": "S86",
+    "column": "Future_Theme",
+    "cell": "H23",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N24",
+    "paper_id": "C13",
+    "column": "Arch_Pattern",
+    "cell": "M26",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N25",
+    "paper_id": "C13",
+    "column": "Domain",
+    "cell": "P26",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N26",
+    "paper_id": "S79",
+    "column": "Edu_Level",
+    "cell": "Q27",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N27",
+    "paper_id": "S66",
+    "column": "Arch_Pattern",
+    "cell": "M28",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N28",
+    "paper_id": "S66",
+    "column": "Eval_Design",
+    "cell": "T28",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N29",
+    "paper_id": "S57",
+    "column": "Future_Theme",
+    "cell": "H30",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   },
+   {
+    "log_id": "N30",
+    "paper_id": "C23",
+    "column": "Comparison_Type",
+    "cell": "U37",
+    "leading_removed": "'\\n\\n'",
+    "status": "PASS"
+   }
+  ],
+  "pass": true
+ },
+ "align_checks": [
+  [
+   "Plan sample = 36 Paper_IDs",
+   "PASS",
+   ""
+  ],
+  [
+   "Coder 1, Coder 2 (normalized) and Plan have identical Paper_ID sets",
+   "PASS",
+   ""
+  ],
+  [
+   "Identical blind order in Plan, Coder 1 and Coder 2",
+   "PASS",
+   ""
+  ],
+  [
+   "No duplicate Paper_IDs",
+   "PASS",
+   ""
+  ],
+  [
+   "Coder 1 and Coder 2 headers identical",
+   "PASS",
+   ""
+  ],
+  [
+   "Codebook_extract identical in both coder sheets",
+   "PASS",
+   ""
+  ],
+  [
+   "Sample composition 19 Primary / 12 Secondary / 5 Conceptual",
+   "PASS",
+   "{'Secondary': 12, 'Primary': 19, 'Conceptual': 5}"
+  ],
+  [
+   "Plan Study_Role matches Coder 1",
+   "PASS",
+   ""
+  ],
+  [
+   "Tier B set = papers both coders code as Primary (19)",
+   "PASS",
+   "19"
+  ]
+ ],
+ "records": [
+  {
+   "row_id": "R001",
+   "tier": "A",
+   "variable": "Study_Role",
+   "label": "",
+   "vtype": "Nominal (3)",
+   "method": "Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 36,
+   "n_valid": 36,
+   "n_excluded": 0,
+   "exclusion_summary": "",
+   "matches": 36,
+   "pct": 100.0,
+   "raw_n": 36,
+   "raw_matches": 36,
+   "raw_pct": 100.0,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=36)",
+   "prevalence": "",
+   "freq": "Primary: 19/19; Secondary: 12/12; Conceptual: 5/5",
+   "notes": "All 36 pairs identical; role-unresolved papers were excluded from the sample by design (Study_Role gate), so agreement overstates reliability for hard cases.",
+   "cm_id": "R001"
+  },
+  {
+   "row_id": "R002",
+   "tier": "A",
+   "variable": "Limitation_Theme",
+   "label": "Deployment-cost-infrastructure",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 32,
+   "pct": 96.97,
+   "raw_n": 33,
+   "raw_matches": 32,
+   "raw_pct": 96.97,
+   "kappa": 0.9138,
+   "ci_lo": 0.7,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": 8,
+   "pos2": 7,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "",
+   "freq": "Yes: 8/7; No: 25/26",
+   "notes": "",
+   "cm_id": "R002"
+  },
+  {
+   "row_id": "R003",
+   "tier": "A",
+   "variable": "Limitation_Theme",
+   "label": "Ethics-governance-access",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 32,
+   "pct": 96.97,
+   "raw_n": 33,
+   "raw_matches": 32,
+   "raw_pct": 96.97,
+   "kappa": 0.8911,
+   "ci_lo": 0.6202,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1997,
+   "reps_undef": 3,
+   "undef_pct": 0.15,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": 6,
+   "pos2": 5,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "",
+   "freq": "Yes: 6/5; No: 27/28",
+   "notes": "",
+   "cm_id": "R003"
+  },
+  {
+   "row_id": "R004",
+   "tier": "A",
+   "variable": "Limitation_Theme",
+   "label": "Evaluation-design",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 30,
+   "pct": 90.91,
+   "raw_n": 33,
+   "raw_matches": 30,
+   "raw_pct": 90.91,
+   "kappa": 0.8,
+   "ci_lo": 0.55,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": 11,
+   "pos2": 12,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound < 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "",
+   "freq": "Yes: 11/12; No: 22/21",
+   "notes": "",
+   "cm_id": "R004"
+  },
+  {
+   "row_id": "R005",
+   "tier": "A",
+   "variable": "Limitation_Theme",
+   "label": "Human-factors-usability",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "% agreement only (sparse label)",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 33,
+   "pct": 100.0,
+   "raw_n": 33,
+   "raw_matches": 33,
+   "raw_pct": 100.0,
+   "kappa": null,
+   "ci_lo": null,
+   "ci_hi": null,
+   "reps_req": null,
+   "reps_valid": null,
+   "reps_undef": null,
+   "undef_pct": null,
+   "ci_stability": "",
+   "pos1": 1,
+   "pos2": 1,
+   "sparse": "Yes: positives <3 for both coders (Plan Rule 4 and Variables sheet readings agree)",
+   "status": "% agreement only; kappa not calculated (Plan sparse-label rule)",
+   "target": "Not assessed against kappa target",
+   "prevalence": "",
+   "freq": "Yes: 1/1; No: 32/32",
+   "notes": "",
+   "cm_id": ""
+  },
+  {
+   "row_id": "R006",
+   "tier": "A",
+   "variable": "Limitation_Theme",
+   "label": "Not-reported",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 33,
+   "pct": 100.0,
+   "raw_n": 33,
+   "raw_matches": 33,
+   "raw_pct": 100.0,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1999,
+   "reps_undef": 1,
+   "undef_pct": 0.05,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": 9,
+   "pos2": 9,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "",
+   "freq": "Yes: 9/9; No: 24/24",
+   "notes": "",
+   "cm_id": "R006"
+  },
+  {
+   "row_id": "R007",
+   "tier": "A",
+   "variable": "Limitation_Theme",
+   "label": "Pedagogical-design-content",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "% agreement only (sparse label)",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 32,
+   "pct": 96.97,
+   "raw_n": 33,
+   "raw_matches": 32,
+   "raw_pct": 96.97,
+   "kappa": null,
+   "ci_lo": null,
+   "ci_hi": null,
+   "reps_req": null,
+   "reps_valid": null,
+   "reps_undef": null,
+   "undef_pct": null,
+   "ci_stability": "",
+   "pos1": 1,
+   "pos2": 2,
+   "sparse": "Yes: positives <3 for both coders (Plan Rule 4 and Variables sheet readings agree)",
+   "status": "% agreement only; kappa not calculated (Plan sparse-label rule)",
+   "target": "Not assessed against kappa target",
+   "prevalence": "",
+   "freq": "Yes: 1/2; No: 32/31",
+   "notes": "",
+   "cm_id": ""
+  },
+  {
+   "row_id": "R008",
+   "tier": "A",
+   "variable": "Limitation_Theme",
+   "label": "Review-method",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 33,
+   "pct": 100.0,
+   "raw_n": 33,
+   "raw_matches": 33,
+   "raw_pct": 100.0,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1996,
+   "reps_undef": 4,
+   "undef_pct": 0.2,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": 6,
+   "pos2": 6,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "",
+   "freq": "Yes: 6/6; No: 27/27",
+   "notes": "",
+   "cm_id": "R008"
+  },
+  {
+   "row_id": "R009",
+   "tier": "A",
+   "variable": "Limitation_Theme",
+   "label": "Sample-generalizability",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 33,
+   "pct": 100.0,
+   "raw_n": 33,
+   "raw_matches": 33,
+   "raw_pct": 100.0,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": 11,
+   "pos2": 11,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "",
+   "freq": "Yes: 11/11; No: 22/22",
+   "notes": "",
+   "cm_id": "R009"
+  },
+  {
+   "row_id": "R010",
+   "tier": "A",
+   "variable": "Limitation_Theme",
+   "label": "Technical-performance-capability",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 32,
+   "pct": 96.97,
+   "raw_n": 33,
+   "raw_matches": 32,
+   "raw_pct": 96.97,
+   "kappa": 0.9043,
+   "ci_lo": 0.6526,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1999,
+   "reps_undef": 1,
+   "undef_pct": 0.05,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": 7,
+   "pos2": 6,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "",
+   "freq": "Yes: 7/6; No: 26/27",
+   "notes": "",
+   "cm_id": "R010"
+  },
+  {
+   "row_id": "R011",
+   "tier": "A",
+   "variable": "Future_Theme",
+   "label": "Deployment-integration-standards",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 33,
+   "pct": 100.0,
+   "raw_n": 33,
+   "raw_matches": 33,
+   "raw_pct": 100.0,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1999,
+   "reps_undef": 1,
+   "undef_pct": 0.05,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": 7,
+   "pos2": 7,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "",
+   "freq": "Yes: 7/7; No: 26/26",
+   "notes": "",
+   "cm_id": "R011"
+  },
+  {
+   "row_id": "R012",
+   "tier": "A",
+   "variable": "Future_Theme",
+   "label": "Ethics-governance-inclusion",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 30,
+   "pct": 90.91,
+   "raw_n": 33,
+   "raw_matches": 30,
+   "raw_pct": 90.91,
+   "kappa": 0.8177,
+   "ci_lo": 0.5777,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": 16,
+   "pos2": 15,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound < 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "",
+   "freq": "Yes: 16/15; No: 17/18",
+   "notes": "",
+   "cm_id": "R012"
+  },
+  {
+   "row_id": "R013",
+   "tier": "A",
+   "variable": "Future_Theme",
+   "label": "Evaluation-expansion",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 32,
+   "pct": 96.97,
+   "raw_n": 33,
+   "raw_matches": 32,
+   "raw_pct": 96.97,
+   "kappa": 0.9394,
+   "ci_lo": 0.8016,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": 17,
+   "pos2": 16,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "",
+   "freq": "Yes: 17/16; No: 16/17",
+   "notes": "",
+   "cm_id": "R013"
+  },
+  {
+   "row_id": "R014",
+   "tier": "A",
+   "variable": "Future_Theme",
+   "label": "Not-reported",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 33,
+   "pct": 100.0,
+   "raw_n": 33,
+   "raw_matches": 33,
+   "raw_pct": 100.0,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1898,
+   "reps_undef": 102,
+   "undef_pct": 5.1,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": 3,
+   "pos2": 3,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "High prevalence imbalance (>=90%): C1: 'No' = 91%; C2: 'No' = 91%",
+   "freq": "Yes: 3/3; No: 30/30",
+   "notes": "",
+   "cm_id": "R014"
+  },
+  {
+   "row_id": "R015",
+   "tier": "A",
+   "variable": "Future_Theme",
+   "label": "Pedagogical-design",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 31,
+   "pct": 93.94,
+   "raw_n": 33,
+   "raw_matches": 31,
+   "raw_pct": 93.94,
+   "kappa": 0.8472,
+   "ci_lo": 0.5926,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": 9,
+   "pos2": 9,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound < 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "",
+   "freq": "Yes: 9/9; No: 24/24",
+   "notes": "",
+   "cm_id": "R015"
+  },
+  {
+   "row_id": "R016",
+   "tier": "A",
+   "variable": "Future_Theme",
+   "label": "Review-and-theory-development",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "% agreement only (sparse label)",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 33,
+   "pct": 100.0,
+   "raw_n": 33,
+   "raw_matches": 33,
+   "raw_pct": 100.0,
+   "kappa": null,
+   "ci_lo": null,
+   "ci_hi": null,
+   "reps_req": null,
+   "reps_valid": null,
+   "reps_undef": null,
+   "undef_pct": null,
+   "ci_stability": "",
+   "pos1": 2,
+   "pos2": 2,
+   "sparse": "Yes: positives <3 for both coders (Plan Rule 4 and Variables sheet readings agree)",
+   "status": "% agreement only; kappa not calculated (Plan sparse-label rule)",
+   "target": "Not assessed against kappa target",
+   "prevalence": "",
+   "freq": "Yes: 2/2; No: 31/31",
+   "notes": "",
+   "cm_id": ""
+  },
+  {
+   "row_id": "R017",
+   "tier": "A",
+   "variable": "Future_Theme",
+   "label": "Scope-extension",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 32,
+   "pct": 96.97,
+   "raw_n": 33,
+   "raw_matches": 32,
+   "raw_pct": 96.97,
+   "kappa": 0.9302,
+   "ci_lo": 0.7648,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": 11,
+   "pos2": 10,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "",
+   "freq": "Yes: 11/10; No: 22/23",
+   "notes": "",
+   "cm_id": "R017"
+  },
+  {
+   "row_id": "R018",
+   "tier": "A",
+   "variable": "Future_Theme",
+   "label": "Technical-enhancement",
+   "vtype": "Multi-label theme (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 36,
+   "both_present": 33,
+   "n_valid": 33,
+   "n_excluded": 3,
+   "exclusion_summary": "S49, S64, C28 theme pairs excluded (non-codebook labels); not treated as absence",
+   "matches": 32,
+   "pct": 96.97,
+   "raw_n": 33,
+   "raw_matches": 32,
+   "raw_pct": 96.97,
+   "kappa": 0.9374,
+   "ci_lo": 0.7925,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": 19,
+   "pos2": 20,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=33)",
+   "prevalence": "",
+   "freq": "Yes: 19/20; No: 14/13",
+   "notes": "",
+   "cm_id": "R018"
+  },
+  {
+   "row_id": "R019",
+   "tier": "B",
+   "variable": "Evidence_Grade",
+   "label": "",
+   "vtype": "Ordinal",
+   "method": "Linear-weighted Cohen's kappa (Plan scale, k=5)",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 18,
+   "n_excluded": 1,
+   "exclusion_summary": "N/A vs value: 1",
+   "matches": 18,
+   "pct": 100.0,
+   "raw_n": 19,
+   "raw_matches": 18,
+   "raw_pct": 94.74,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=18)",
+   "prevalence": "",
+   "freq": "E1: 4/4; E2: 8/8; E4: 6/6",
+   "notes": "Valid-pair kappa excludes N/A and non-codebook pairs. Raw all-pairs agreement counts them as literal non-matches (treatment of non-codebook pairs in the raw record is open question Q3).",
+   "cm_id": "R019"
+  },
+  {
+   "row_id": "R020",
+   "tier": "B",
+   "variable": "Capability_Evidence",
+   "label": "",
+   "vtype": "Ordinal",
+   "method": "Linear-weighted Cohen's kappa (Plan scale, k=4)",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 17,
+   "n_excluded": 2,
+   "exclusion_summary": "Decision 7 (S49): 1; N/A vs value: 1",
+   "matches": 17,
+   "pct": 100.0,
+   "raw_n": 19,
+   "raw_matches": 17,
+   "raw_pct": 89.47,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1926,
+   "reps_undef": 74,
+   "undef_pct": 3.7,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=17)",
+   "prevalence": "",
+   "freq": "Technically-validated: 3/3; User-tested: 14/14",
+   "notes": "Valid-pair kappa excludes N/A and non-codebook pairs. Raw all-pairs agreement counts them as literal non-matches (treatment of non-codebook pairs in the raw record is open question Q3).",
+   "cm_id": "R020"
+  },
+  {
+   "row_id": "R021",
+   "tier": "B",
+   "variable": "Closed_Loop",
+   "label": "",
+   "vtype": "Ordinal",
+   "method": "Linear-weighted Cohen's kappa (Plan scale, k=3)",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 17,
+   "n_excluded": 2,
+   "exclusion_summary": "non-codebook / invalid / Unclear: 1; N/A vs value: 1",
+   "matches": 17,
+   "pct": 100.0,
+   "raw_n": 19,
+   "raw_matches": 17,
+   "raw_pct": 89.47,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=17)",
+   "prevalence": "",
+   "freq": "No: 8/8; Partial: 2/2; Full: 7/7",
+   "notes": "Valid-pair kappa excludes N/A and non-codebook pairs. Raw all-pairs agreement counts them as literal non-matches (treatment of non-codebook pairs in the raw record is open question Q3).",
+   "cm_id": "R021"
+  },
+  {
+   "row_id": "R022",
+   "tier": "B",
+   "variable": "Agentic_Level",
+   "label": "",
+   "vtype": "Ordinal",
+   "method": "Linear-weighted Cohen's kappa (Plan scale, k=3)",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 17,
+   "n_excluded": 2,
+   "exclusion_summary": "N/A vs value: 1; non-codebook / invalid / Unclear: 1",
+   "matches": 17,
+   "pct": 100.0,
+   "raw_n": 19,
+   "raw_matches": 17,
+   "raw_pct": 89.47,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=17)",
+   "prevalence": "",
+   "freq": "None: 1/1; Conversational-only: 9/9; Agentic: 7/7",
+   "notes": "Valid-pair kappa excludes N/A and non-codebook pairs. Raw all-pairs agreement counts them as literal non-matches (treatment of non-codebook pairs in the raw record is open question Q3).",
+   "cm_id": "R022"
+  },
+  {
+   "row_id": "R023",
+   "tier": "B",
+   "variable": "Multimodal",
+   "label": "",
+   "vtype": "Nominal",
+   "method": "Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 19,
+   "n_excluded": 0,
+   "exclusion_summary": "N/A vs value (kept as literal response in primary): 1",
+   "matches": 18,
+   "pct": 94.74,
+   "raw_n": 19,
+   "raw_matches": 18,
+   "raw_pct": 94.74,
+   "kappa": 0.8766,
+   "ci_lo": 0.5778,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1999,
+   "reps_undef": 1,
+   "undef_pct": 0.05,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound < 0.61; reliability not inferred from the point estimate alone (n=19)",
+   "prevalence": "",
+   "freq": "N/A: 0/1; No: 14/13; Yes: 5/5",
+   "notes": "Primary variant keeps N/A as a distinct observed response (Part 6: retain unmatched raw string); a companion row removes N/A pairs. ",
+   "cm_id": "R023"
+  },
+  {
+   "row_id": "R024",
+   "tier": "B",
+   "variable": "Multimodal",
+   "label": "",
+   "vtype": "Nominal",
+   "method": "Cohen's kappa (companion)",
+   "variant": "companion: valid Plan-category pairs only (N/A pairs removed)",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 18,
+   "n_excluded": 1,
+   "exclusion_summary": "N/A vs value (kept as literal response in primary): 1; plus N/A pairs removed",
+   "matches": 18,
+   "pct": 100.0,
+   "raw_n": 19,
+   "raw_matches": 18,
+   "raw_pct": 94.74,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1993,
+   "reps_undef": 7,
+   "undef_pct": 0.35,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=18)",
+   "prevalence": "",
+   "freq": "No: 13/13; Yes: 5/5",
+   "notes": "Companion analysis, reported next to the primary variant for transparency.",
+   "cm_id": "R024"
+  },
+  {
+   "row_id": "R025",
+   "tier": "B",
+   "variable": "Theory_Grounding",
+   "label": "",
+   "vtype": "Nominal",
+   "method": "Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 18,
+   "n_excluded": 1,
+   "exclusion_summary": "Decision 7 (S49): 1",
+   "matches": 18,
+   "pct": 100.0,
+   "raw_n": 19,
+   "raw_matches": 18,
+   "raw_pct": 94.74,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1998,
+   "reps_undef": 2,
+   "undef_pct": 0.1,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=18)",
+   "prevalence": "",
+   "freq": "Cited-only: 1/1; Integrated: 12/12; None: 5/5",
+   "notes": "",
+   "cm_id": "R025"
+  },
+  {
+   "row_id": "R026",
+   "tier": "B",
+   "variable": "Claim_Supported",
+   "label": "",
+   "vtype": "Nominal",
+   "method": "Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 19,
+   "n_excluded": 0,
+   "exclusion_summary": "none",
+   "matches": 17,
+   "pct": 89.47,
+   "raw_n": 19,
+   "raw_matches": 17,
+   "raw_pct": 89.47,
+   "kappa": 0.8486,
+   "ci_lo": 0.6122,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=19)",
+   "prevalence": "",
+   "freq": "No-claim: 2/3; Not-supported: 9/8; Partially: 3/4; Supported: 5/4",
+   "notes": "",
+   "cm_id": "R026"
+  },
+  {
+   "row_id": "R027",
+   "tier": "B",
+   "variable": "Eval_Design",
+   "label": "",
+   "vtype": "Nominal",
+   "method": "Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 18,
+   "n_excluded": 1,
+   "exclusion_summary": "Decision 7 (S49): 1",
+   "matches": 18,
+   "pct": 100.0,
+   "raw_n": 19,
+   "raw_matches": 18,
+   "raw_pct": 94.74,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=18)",
+   "prevalence": "",
+   "freq": "Control-comparison: 9/9; Randomized: 1/1; Single-group: 8/8",
+   "notes": "",
+   "cm_id": "R027"
+  },
+  {
+   "row_id": "R028",
+   "tier": "B",
+   "variable": "Comparison_Type",
+   "label": "",
+   "vtype": "Nominal",
+   "method": "Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 18,
+   "n_excluded": 1,
+   "exclusion_summary": "Decision 7 (S49): 1",
+   "matches": 16,
+   "pct": 88.89,
+   "raw_n": 19,
+   "raw_matches": 16,
+   "raw_pct": 84.21,
+   "kappa": 0.8494,
+   "ci_lo": 0.6218,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=18)",
+   "prevalence": "",
+   "freq": "No-comparison: 8/7; Vs-AI-non-immersive: 1/2; Vs-non-AI-immersive: 3/3; Vs-other-AI-system: 3/3; Vs-traditional-instruction: 3/3",
+   "notes": "",
+   "cm_id": "R028"
+  },
+  {
+   "row_id": "R029",
+   "tier": "B",
+   "variable": "Domain",
+   "label": "",
+   "vtype": "Nominal",
+   "method": "Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 18,
+   "n_excluded": 1,
+   "exclusion_summary": "Decision 7 (S49): 1",
+   "matches": 17,
+   "pct": 94.44,
+   "raw_n": 19,
+   "raw_matches": 17,
+   "raw_pct": 89.47,
+   "kappa": 0.9321,
+   "ci_lo": 0.7759,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=18)",
+   "prevalence": "",
+   "freq": "Arts: 3/3; General: 4/5; Healthcare: 1/1; Language: 2/2; Non-educational: 2/2; STEM: 5/4; Teacher-education: 1/1",
+   "notes": "",
+   "cm_id": "R029"
+  },
+  {
+   "row_id": "R030",
+   "tier": "B",
+   "variable": "Edu_Level",
+   "label": "",
+   "vtype": "Nominal",
+   "method": "Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 19,
+   "n_excluded": 0,
+   "exclusion_summary": "N/A vs value (kept as literal response in primary): 1",
+   "matches": 18,
+   "pct": 94.74,
+   "raw_n": 19,
+   "raw_matches": 18,
+   "raw_pct": 94.74,
+   "kappa": 0.8889,
+   "ci_lo": 0.6667,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1997,
+   "reps_undef": 3,
+   "undef_pct": 0.15,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=19)",
+   "prevalence": "",
+   "freq": "Higher-ed: 13/13; K-12: 1/1; N/A: 1/0; Not-reported: 4/5",
+   "notes": "Primary variant keeps N/A as a distinct observed response (Part 6: retain unmatched raw string); a companion row removes N/A pairs. ",
+   "cm_id": "R030"
+  },
+  {
+   "row_id": "R031",
+   "tier": "B",
+   "variable": "Edu_Level",
+   "label": "",
+   "vtype": "Nominal",
+   "method": "Cohen's kappa (companion)",
+   "variant": "companion: valid Plan-category pairs only (N/A pairs removed)",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 18,
+   "n_excluded": 1,
+   "exclusion_summary": "N/A vs value (kept as literal response in primary): 1; plus N/A pairs removed",
+   "matches": 18,
+   "pct": 100.0,
+   "raw_n": 19,
+   "raw_matches": 18,
+   "raw_pct": 94.74,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=18)",
+   "prevalence": "",
+   "freq": "Higher-ed: 13/13; K-12: 1/1; Not-reported: 4/4",
+   "notes": "Companion analysis, reported next to the primary variant for transparency.",
+   "cm_id": "R031"
+  },
+  {
+   "row_id": "R032",
+   "tier": "B",
+   "variable": "Arch_Pattern",
+   "label": "",
+   "vtype": "Nominal, collapsed to Plan groups",
+   "method": "Cohen's kappa on Plan collapse-map groups",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 18,
+   "n_excluded": 1,
+   "exclusion_summary": "Decision 7 (S49): 1; N/A vs value (kept as literal response in primary): 1",
+   "matches": 16,
+   "pct": 88.89,
+   "raw_n": 19,
+   "raw_matches": 16,
+   "raw_pct": 84.21,
+   "kappa": 0.8642,
+   "ci_lo": 0.6651,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=18)",
+   "prevalence": "",
+   "freq": "Adaptive tutoring: 2/2; Conversational avatar: 5/5; Generative or multimodal pipeline: 4/3; N/A: 0/1; Other / not reported: 2/1; Platform or framework: 3/4; Retrieval / memory agent: 2/2",
+   "notes": "Primary variant keeps N/A as a distinct observed response (Part 6: retain unmatched raw string); a companion row removes N/A pairs. Collapse map = Plan Collapse_Maps exactly; unmatched labels stay unmapped. ",
+   "cm_id": "R032"
+  },
+  {
+   "row_id": "R033",
+   "tier": "B",
+   "variable": "Arch_Pattern",
+   "label": "",
+   "vtype": "Nominal, collapsed to Plan groups",
+   "method": "Cohen's kappa (companion)",
+   "variant": "companion: valid Plan-category pairs only (N/A pairs removed)",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 17,
+   "n_excluded": 2,
+   "exclusion_summary": "Decision 7 (S49): 1; N/A vs value (kept as literal response in primary): 1; plus N/A pairs removed",
+   "matches": 16,
+   "pct": 94.12,
+   "raw_n": 19,
+   "raw_matches": 16,
+   "raw_pct": 84.21,
+   "kappa": 0.927,
+   "ci_lo": 0.7692,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=17)",
+   "prevalence": "",
+   "freq": "Adaptive tutoring: 2/2; Conversational avatar: 5/5; Generative or multimodal pipeline: 3/3; Other / not reported: 2/1; Platform or framework: 3/4; Retrieval / memory agent: 2/2",
+   "notes": "Companion analysis, reported next to the primary variant for transparency.",
+   "cm_id": "R033"
+  },
+  {
+   "row_id": "R034",
+   "tier": "B",
+   "variable": "Instructional_Role",
+   "label": "",
+   "vtype": "Nominal, collapsed to Plan groups",
+   "method": "Cohen's kappa on Plan collapse-map groups",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 19,
+   "n_excluded": 0,
+   "exclusion_summary": "N/A vs value (kept as literal response in primary): 1",
+   "matches": 17,
+   "pct": 89.47,
+   "raw_n": 19,
+   "raw_matches": 17,
+   "raw_pct": 89.47,
+   "kappa": 0.8031,
+   "ci_lo": 0.5086,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1999,
+   "reps_undef": 1,
+   "undef_pct": 0.05,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound < 0.61; reliability not inferred from the point estimate alone (n=19)",
+   "prevalence": "",
+   "freq": "Content and assessment: 2/1; N/A: 1/0; Partner: 2/2; Technical / other: 2/3; Tutoring and mentoring: 12/13",
+   "notes": "Primary variant keeps N/A as a distinct observed response (Part 6: retain unmatched raw string); a companion row removes N/A pairs. Collapse map = Plan Collapse_Maps exactly; unmatched labels stay unmapped. ",
+   "cm_id": "R034"
+  },
+  {
+   "row_id": "R035",
+   "tier": "B",
+   "variable": "Instructional_Role",
+   "label": "",
+   "vtype": "Nominal, collapsed to Plan groups",
+   "method": "Cohen's kappa (companion)",
+   "variant": "companion: valid Plan-category pairs only (N/A pairs removed)",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 18,
+   "n_excluded": 1,
+   "exclusion_summary": "N/A vs value (kept as literal response in primary): 1; plus N/A pairs removed",
+   "matches": 17,
+   "pct": 94.44,
+   "raw_n": 19,
+   "raw_matches": 17,
+   "raw_pct": 89.47,
+   "kappa": 0.8861,
+   "ci_lo": 0.5909,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1999,
+   "reps_undef": 1,
+   "undef_pct": 0.05,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound < 0.61; reliability not inferred from the point estimate alone (n=18)",
+   "prevalence": "",
+   "freq": "Content and assessment: 2/1; Partner: 2/2; Technical / other: 2/2; Tutoring and mentoring: 12/13",
+   "notes": "Companion analysis, reported next to the primary variant for transparency.",
+   "cm_id": "R035"
+  },
+  {
+   "row_id": "R036",
+   "tier": "B",
+   "variable": "GenAI_Type",
+   "label": "LLM-text",
+   "vtype": "Multi-label (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 16,
+   "n_excluded": 3,
+   "exclusion_summary": "Decision 7 (S49): 1; N/A vs value: 1; invalid/missing: 1",
+   "matches": 16,
+   "pct": 100.0,
+   "raw_n": 16,
+   "raw_matches": 16,
+   "raw_pct": 100.0,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1997,
+   "reps_undef": 3,
+   "undef_pct": 0.15,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": 11,
+   "pos2": 11,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=16)",
+   "prevalence": "",
+   "freq": "Yes: 11/11; No: 5/5",
+   "notes": "Only the Plan's main labels are analysed; other codebook labels in cells are ignored (counts: none).",
+   "cm_id": "R036"
+  },
+  {
+   "row_id": "R037",
+   "tier": "B",
+   "variable": "GenAI_Type",
+   "label": "Speech-synthesis",
+   "vtype": "Multi-label (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 16,
+   "n_excluded": 3,
+   "exclusion_summary": "Decision 7 (S49): 1; N/A vs value: 1; invalid/missing: 1",
+   "matches": 16,
+   "pct": 100.0,
+   "raw_n": 16,
+   "raw_matches": 16,
+   "raw_pct": 100.0,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1977,
+   "reps_undef": 23,
+   "undef_pct": 1.15,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": 4,
+   "pos2": 4,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=16)",
+   "prevalence": "",
+   "freq": "Yes: 4/4; No: 12/12",
+   "notes": "Only the Plan's main labels are analysed; other codebook labels in cells are ignored (counts: none).",
+   "cm_id": "R037"
+  },
+  {
+   "row_id": "R038",
+   "tier": "B",
+   "variable": "GenAI_Type",
+   "label": "None",
+   "vtype": "Multi-label (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 16,
+   "n_excluded": 3,
+   "exclusion_summary": "Decision 7 (S49): 1; N/A vs value: 1; invalid/missing: 1",
+   "matches": 16,
+   "pct": 100.0,
+   "raw_n": 16,
+   "raw_matches": 16,
+   "raw_pct": 100.0,
+   "kappa": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1996,
+   "reps_undef": 4,
+   "undef_pct": 0.2,
+   "ci_stability": "Generally stable (<=10% undefined); degenerate CI (all valid replicates identical)",
+   "pos1": 5,
+   "pos2": 5,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound >= 0.61; reliability not inferred from the point estimate alone (n=16)",
+   "prevalence": "",
+   "freq": "Yes: 5/5; No: 11/11",
+   "notes": "Only the Plan's main labels are analysed; other codebook labels in cells are ignored (counts: none).",
+   "cm_id": "R038"
+  },
+  {
+   "row_id": "R039",
+   "tier": "B",
+   "variable": "Eval_Type",
+   "label": "Usability-perception",
+   "vtype": "Multi-label (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 18,
+   "n_excluded": 1,
+   "exclusion_summary": "Decision 7 (S49): 1",
+   "matches": 16,
+   "pct": 88.89,
+   "raw_n": 18,
+   "raw_matches": 16,
+   "raw_pct": 88.89,
+   "kappa": 0.6087,
+   "ci_lo": 0.0,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 1980,
+   "reps_undef": 20,
+   "undef_pct": 1.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": 14,
+   "pos2": 16,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate < 0.61 (unrounded); CI lower bound < 0.61; reliability not inferred from the point estimate alone (n=18)",
+   "prevalence": "",
+   "freq": "Yes: 14/16; No: 4/2",
+   "notes": "Only the Plan's main labels are analysed; other codebook labels in cells are ignored (counts: none).",
+   "cm_id": "R039"
+  },
+  {
+   "row_id": "R040",
+   "tier": "B",
+   "variable": "Eval_Type",
+   "label": "Qualitative",
+   "vtype": "Multi-label (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 18,
+   "n_excluded": 1,
+   "exclusion_summary": "Decision 7 (S49): 1",
+   "matches": 15,
+   "pct": 83.33,
+   "raw_n": 18,
+   "raw_matches": 15,
+   "raw_pct": 83.33,
+   "kappa": 0.6087,
+   "ci_lo": 0.087,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": 6,
+   "pos2": 5,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate < 0.61 (unrounded); CI lower bound < 0.61; reliability not inferred from the point estimate alone (n=18)",
+   "prevalence": "",
+   "freq": "Yes: 6/5; No: 12/13",
+   "notes": "Only the Plan's main labels are analysed; other codebook labels in cells are ignored (counts: none).",
+   "cm_id": "R040"
+  },
+  {
+   "row_id": "R041",
+   "tier": "B",
+   "variable": "Eval_Type",
+   "label": "Technical",
+   "vtype": "Multi-label (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 18,
+   "n_excluded": 1,
+   "exclusion_summary": "Decision 7 (S49): 1",
+   "matches": 16,
+   "pct": 88.89,
+   "raw_n": 18,
+   "raw_matches": 16,
+   "raw_pct": 88.89,
+   "kappa": 0.7692,
+   "ci_lo": 0.4444,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": 8,
+   "pos2": 6,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound < 0.61; reliability not inferred from the point estimate alone (n=18)",
+   "prevalence": "",
+   "freq": "Yes: 8/6; No: 10/12",
+   "notes": "Only the Plan's main labels are analysed; other codebook labels in cells are ignored (counts: none).",
+   "cm_id": "R041"
+  },
+  {
+   "row_id": "R042",
+   "tier": "B",
+   "variable": "Eval_Type",
+   "label": "Learning-outcome",
+   "vtype": "Multi-label (yes/no per label)",
+   "method": "Per-label Cohen's kappa",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 18,
+   "n_excluded": 1,
+   "exclusion_summary": "Decision 7 (S49): 1",
+   "matches": 17,
+   "pct": 94.44,
+   "raw_n": 18,
+   "raw_matches": 17,
+   "raw_pct": 94.44,
+   "kappa": 0.88,
+   "ci_lo": 0.5714,
+   "ci_hi": 1.0,
+   "reps_req": 2000,
+   "reps_valid": 2000,
+   "reps_undef": 0,
+   "undef_pct": 0.0,
+   "ci_stability": "Generally stable (<=10% undefined)",
+   "pos1": 6,
+   "pos2": 7,
+   "sparse": "No",
+   "status": "Computed",
+   "target": "Point estimate >= 0.61 (unrounded); CI lower bound < 0.61; reliability not inferred from the point estimate alone (n=18)",
+   "prevalence": "",
+   "freq": "Yes: 6/7; No: 12/11",
+   "notes": "Only the Plan's main labels are analysed; other codebook labels in cells are ignored (counts: none).",
+   "cm_id": "R042"
+  },
+  {
+   "row_id": "R043",
+   "tier": "B",
+   "variable": "Q1_Aim",
+   "label": "",
+   "vtype": "Binary",
+   "method": "% agreement only (Plan)",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 19,
+   "n_excluded": 0,
+   "exclusion_summary": "",
+   "matches": 19,
+   "pct": 100.0,
+   "raw_n": 19,
+   "raw_matches": 19,
+   "raw_pct": 100.0,
+   "kappa": null,
+   "ci_lo": null,
+   "ci_hi": null,
+   "reps_req": null,
+   "reps_valid": null,
+   "reps_undef": null,
+   "undef_pct": null,
+   "ci_stability": "",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "% agreement only",
+   "target": "Not assessed (Plan: % agreement only; kappa unstable at near-ceiling prevalence)",
+   "prevalence": "High prevalence imbalance (>=90%): C1: '1' = 100%; C2: '1' = 100%",
+   "freq": "1: 19/19",
+   "notes": "",
+   "cm_id": ""
+  },
+  {
+   "row_id": "R044",
+   "tier": "B",
+   "variable": "Q2_Sample",
+   "label": "",
+   "vtype": "Binary",
+   "method": "% agreement only (Plan)",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 19,
+   "n_excluded": 0,
+   "exclusion_summary": "",
+   "matches": 19,
+   "pct": 100.0,
+   "raw_n": 19,
+   "raw_matches": 19,
+   "raw_pct": 100.0,
+   "kappa": null,
+   "ci_lo": null,
+   "ci_hi": null,
+   "reps_req": null,
+   "reps_valid": null,
+   "reps_undef": null,
+   "undef_pct": null,
+   "ci_stability": "",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "% agreement only",
+   "target": "Not assessed (Plan: % agreement only; kappa unstable at near-ceiling prevalence)",
+   "prevalence": "",
+   "freq": "1: 14/14; 0: 5/5",
+   "notes": "",
+   "cm_id": ""
+  },
+  {
+   "row_id": "R045",
+   "tier": "B",
+   "variable": "Q3_Instrument",
+   "label": "",
+   "vtype": "Binary",
+   "method": "% agreement only (Plan)",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 19,
+   "n_excluded": 0,
+   "exclusion_summary": "",
+   "matches": 19,
+   "pct": 100.0,
+   "raw_n": 19,
+   "raw_matches": 19,
+   "raw_pct": 100.0,
+   "kappa": null,
+   "ci_lo": null,
+   "ci_hi": null,
+   "reps_req": null,
+   "reps_valid": null,
+   "reps_undef": null,
+   "undef_pct": null,
+   "ci_stability": "",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "% agreement only",
+   "target": "Not assessed (Plan: % agreement only; kappa unstable at near-ceiling prevalence)",
+   "prevalence": "High prevalence imbalance (>=90%): C1: '1' = 100%; C2: '1' = 100%",
+   "freq": "1: 19/19",
+   "notes": "",
+   "cm_id": ""
+  },
+  {
+   "row_id": "R046",
+   "tier": "B",
+   "variable": "Q4_Comparison",
+   "label": "",
+   "vtype": "Binary",
+   "method": "% agreement only (Plan)",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 19,
+   "n_excluded": 0,
+   "exclusion_summary": "",
+   "matches": 19,
+   "pct": 100.0,
+   "raw_n": 19,
+   "raw_matches": 19,
+   "raw_pct": 100.0,
+   "kappa": null,
+   "ci_lo": null,
+   "ci_hi": null,
+   "reps_req": null,
+   "reps_valid": null,
+   "reps_undef": null,
+   "undef_pct": null,
+   "ci_stability": "",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "% agreement only",
+   "target": "Not assessed (Plan: % agreement only; kappa unstable at near-ceiling prevalence)",
+   "prevalence": "",
+   "freq": "1: 11/11; 0: 8/8",
+   "notes": "",
+   "cm_id": ""
+  },
+  {
+   "row_id": "R047",
+   "tier": "B",
+   "variable": "Q5_Limitations",
+   "label": "",
+   "vtype": "Binary",
+   "method": "% agreement only (Plan)",
+   "variant": "primary",
+   "sample_n": 19,
+   "both_present": 19,
+   "n_valid": 19,
+   "n_excluded": 0,
+   "exclusion_summary": "",
+   "matches": 16,
+   "pct": 84.21,
+   "raw_n": 19,
+   "raw_matches": 16,
+   "raw_pct": 84.21,
+   "kappa": null,
+   "ci_lo": null,
+   "ci_hi": null,
+   "reps_req": null,
+   "reps_valid": null,
+   "reps_undef": null,
+   "undef_pct": null,
+   "ci_stability": "",
+   "pos1": null,
+   "pos2": null,
+   "sparse": "",
+   "status": "% agreement only",
+   "target": "Not assessed (Plan: % agreement only; kappa unstable at near-ceiling prevalence)",
+   "prevalence": "High prevalence imbalance (>=90%): C2: '1' = 95%",
+   "freq": "1: 15/18; 0: 4/1",
+   "notes": "",
+   "cm_id": ""
+  }
+ ],
+ "exclusions": [
+  {
+   "variable": "Limitation_Theme",
+   "label": "all labels",
+   "paper_id": "S49",
+   "coder1": "Synthetic-tasks-only; Testnet-blockchain; No-human-AI-interaction; No-3D-or-visual-grounding",
+   "coder2": "Technical-performance-capability; Evaluation-design",
+   "code": "NONCODEBOOK_THEME",
+   "reason": "Coder 1 theme labels are not codebook labels; presence of codebook labels cannot be classified; not treated as absence",
+   "decision": "Approved S49/S64/C28 theme-pair exclusion (Decision 7 / Part 6)"
+  },
+  {
+   "variable": "Limitation_Theme",
+   "label": "all labels",
+   "paper_id": "S64",
+   "coder1": "Rapidly-evolving-field; Thematic-coding-subjectivity; Generalizability-across-domains; Short-term-focus-in-reviewed-studies",
+   "coder2": "Review-method; Evaluation-design",
+   "code": "NONCODEBOOK_THEME",
+   "reason": "Coder 1 theme labels are not codebook labels; presence of codebook labels cannot be classified; not treated as absence",
+   "decision": "Approved S49/S64/C28 theme-pair exclusion (Decision 7 / Part 6)"
+  },
+  {
+   "variable": "Limitation_Theme",
+   "label": "all labels",
+   "paper_id": "C28",
+   "coder1": "Keyword-exclusion-bias; Database-indexing-gap; Single-reviewer-screening",
+   "coder2": "Review-method",
+   "code": "NONCODEBOOK_THEME",
+   "reason": "Coder 1 theme labels are not codebook labels; presence of codebook labels cannot be classified; not treated as absence",
+   "decision": "Approved S49/S64/C28 theme-pair exclusion (Decision 7 / Part 6)"
+  },
+  {
+   "variable": "Future_Theme",
+   "label": "all labels",
+   "paper_id": "S49",
+   "coder1": "Production-blockchain; Active-hypothesis-guidance; Multi-LLM-ensembles; Embodied-vision-language-grounding",
+   "coder2": "Technical-enhancement; Deployment-integration-standards",
+   "code": "NONCODEBOOK_THEME",
+   "reason": "Coder 1 theme labels are not codebook labels; presence of codebook labels cannot be classified; not treated as absence",
+   "decision": "Approved S49/S64/C28 theme-pair exclusion (Decision 7 / Part 6)"
+  },
+  {
+   "variable": "Future_Theme",
+   "label": "all labels",
+   "paper_id": "S64",
+   "coder1": "Continuous-reviews; Domain-focused-studies; Longitudinal-studies; Ethical-awareness-pillar",
+   "coder2": "Review-and-theory-development; Evaluation-expansion; Pedagogical-design; Ethics-governance-inclusion",
+   "code": "NONCODEBOOK_THEME",
+   "reason": "Coder 1 theme labels are not codebook labels; presence of codebook labels cannot be classified; not treated as absence",
+   "decision": "Approved S49/S64/C28 theme-pair exclusion (Decision 7 / Part 6)"
+  },
+  {
+   "variable": "Future_Theme",
+   "label": "all labels",
+   "paper_id": "C28",
+   "coder1": "Multi-reviewer-screening; Inclusive-accessibility-design; AI-powered-assessment; Privacy-and-governance",
+   "coder2": "Pedagogical-design; Evaluation-expansion; Ethics-governance-inclusion; Deployment-integration-standards",
+   "code": "NONCODEBOOK_THEME",
+   "reason": "Coder 1 theme labels are not codebook labels; presence of codebook labels cannot be classified; not treated as absence",
+   "decision": "Approved S49/S64/C28 theme-pair exclusion (Decision 7 / Part 6)"
+  },
+  {
+   "variable": "Evidence_Grade",
+   "label": "",
+   "paper_id": "C20",
+   "coder1": "E2",
+   "coder2": "N/A",
+   "code": "NA_VS_VALUE",
+   "reason": "Applicability disagreement: N/A has no ordinal position; structural non-applicability NOT established; original values preserved",
+   "decision": "Decision 2/3/5 (D1c)"
+  },
+  {
+   "variable": "Capability_Evidence",
+   "label": "",
+   "paper_id": "S49",
+   "coder1": "Demonstrated",
+   "coder2": "Technically-validated",
+   "code": "DECISION7_S49",
+   "reason": "S49 excluded from this Tier B analysis (non-codebook label)",
+   "decision": "Decision 7"
+  },
+  {
+   "variable": "Capability_Evidence",
+   "label": "",
+   "paper_id": "S92",
+   "coder1": "User-tested",
+   "coder2": "N/A",
+   "code": "NA_VS_VALUE",
+   "reason": "Applicability disagreement: N/A has no ordinal position; structural non-applicability NOT established; original values preserved",
+   "decision": "Decision 2/3/5 (D1c)"
+  },
+  {
+   "variable": "Closed_Loop",
+   "label": "",
+   "paper_id": "C81",
+   "coder1": "No",
+   "coder2": "Nio",
+   "code": "INVALID_LABEL",
+   "reason": "Value outside the Plan ordinal scale / codebook (or Unclear=missing); not mapped",
+   "decision": "Part 6 / Plan Rule 3"
+  },
+  {
+   "variable": "Closed_Loop",
+   "label": "",
+   "paper_id": "S92",
+   "coder1": "No",
+   "coder2": "N/A",
+   "code": "NA_VS_VALUE",
+   "reason": "Applicability disagreement: N/A has no ordinal position; structural non-applicability NOT established; original values preserved",
+   "decision": "Decision 2/3/5 (D1c)"
+  },
+  {
+   "variable": "Agentic_Level",
+   "label": "",
+   "paper_id": "S92",
+   "coder1": "Conversational-only",
+   "coder2": "N/A",
+   "code": "NA_VS_VALUE",
+   "reason": "Applicability disagreement: N/A has no ordinal position; structural non-applicability NOT established; original values preserved",
+   "decision": "Decision 2/3/5 (D1c)"
+  },
+  {
+   "variable": "Agentic_Level",
+   "label": "",
+   "paper_id": "S62",
+   "coder1": "None",
+   "coder2": "Non-agentic",
+   "code": "INVALID_LABEL",
+   "reason": "Value outside the Plan ordinal scale / codebook (or Unclear=missing); not mapped",
+   "decision": "Part 6 / Plan Rule 3"
+  },
+  {
+   "variable": "Multimodal",
+   "label": "",
+   "paper_id": "S92",
+   "coder1": "No",
+   "coder2": "N/A",
+   "code": "NA_RETAINED_LITERAL",
+   "reason": "N/A vs value: structural non-applicability NOT established; included in primary kappa as literal 'N/A' response (companion row excludes it)",
+   "decision": "Decision 2/5 (D1c)"
+  },
+  {
+   "variable": "Theory_Grounding",
+   "label": "",
+   "paper_id": "S49",
+   "coder1": "Dual-process-theory; Neuro-symbolic-AI",
+   "coder2": "None",
+   "code": "DECISION7_S49",
+   "reason": "S49 excluded from this Tier B analysis (non-codebook label)",
+   "decision": "Decision 7"
+  },
+  {
+   "variable": "Eval_Design",
+   "label": "",
+   "paper_id": "S49",
+   "coder1": "Comparative-benchmark",
+   "coder2": "Single-group",
+   "code": "DECISION7_S49",
+   "reason": "S49 excluded from this Tier B analysis (non-codebook label)",
+   "decision": "Decision 7"
+  },
+  {
+   "variable": "Comparison_Type",
+   "label": "",
+   "paper_id": "S49",
+   "coder1": "Vs-other-AI-system",
+   "coder2": "Single-group",
+   "code": "DECISION7_S49",
+   "reason": "S49 excluded from this Tier B analysis (non-codebook label)",
+   "decision": "Decision 7"
+  },
+  {
+   "variable": "Domain",
+   "label": "",
+   "paper_id": "S49",
+   "coder1": "Multi-domain (Legal; Economic; Spatial)",
+   "coder2": "Non-educational",
+   "code": "DECISION7_S49",
+   "reason": "S49 excluded from this Tier B analysis (non-codebook label)",
+   "decision": "Decision 7"
+  },
+  {
+   "variable": "Edu_Level",
+   "label": "",
+   "paper_id": "S49",
+   "coder1": "N/A",
+   "coder2": "Not-reported",
+   "code": "NA_RETAINED_LITERAL",
+   "reason": "N/A vs value: structural non-applicability NOT established; included in primary kappa as literal 'N/A' response (companion row excludes it)",
+   "decision": "Decision 2/5 (D1c)"
+  },
+  {
+   "variable": "Arch_Pattern",
+   "label": "",
+   "paper_id": "S49",
+   "coder1": "Neuro-symbolic-multi-agent-blockchain",
+   "coder2": "Multi-agent",
+   "code": "DECISION7_S49",
+   "reason": "S49 excluded from this Tier B analysis (non-codebook label)",
+   "decision": "Decision 7"
+  },
+  {
+   "variable": "Arch_Pattern",
+   "label": "",
+   "paper_id": "S92",
+   "coder1": "Generative-content-pipeline",
+   "coder2": "N/A",
+   "code": "NA_RETAINED_LITERAL",
+   "reason": "N/A vs value: structural non-applicability NOT established; included in primary kappa as literal 'N/A' response (companion row excludes it)",
+   "decision": "Decision 2/5 (D1c)"
+  },
+  {
+   "variable": "Instructional_Role",
+   "label": "",
+   "paper_id": "S49",
+   "coder1": "N/A",
+   "coder2": "Non-instructional-technical",
+   "code": "NA_RETAINED_LITERAL",
+   "reason": "N/A vs value: structural non-applicability NOT established; included in primary kappa as literal 'N/A' response (companion row excludes it)",
+   "decision": "Decision 2/5 (D1c)"
+  },
+  {
+   "variable": "GenAI_Type",
+   "label": "all labels",
+   "paper_id": "S49",
+   "coder1": "LLM",
+   "coder2": "LLM-text",
+   "code": "DECISION7_S49",
+   "reason": "S49 excluded from this Tier B analysis (non-codebook label)",
+   "decision": "Decision 7"
+  },
+  {
+   "variable": "GenAI_Type",
+   "label": "all labels",
+   "paper_id": "S92",
+   "coder1": "LLM-text",
+   "coder2": "N/A",
+   "code": "NA_VS_VALUE",
+   "reason": "N/A is not a label judgement and is not absence; pair left out of per-label kappas; kept in raw record",
+   "decision": "Decision 2 (D1c)"
+  },
+  {
+   "variable": "GenAI_Type",
+   "label": "all labels",
+   "paper_id": "S62",
+   "coder1": "None",
+   "coder2": "Non-generative-AI",
+   "code": "INVALID_LABEL",
+   "reason": "Non-codebook token (Non-generative-AI) or missing; not mapped; not treated as absence",
+   "decision": "Part 6"
+  },
+  {
+   "variable": "Eval_Type",
+   "label": "all labels",
+   "paper_id": "S49",
+   "coder1": "Quantitative",
+   "coder2": "Technical",
+   "code": "DECISION7_S49",
+   "reason": "S49 excluded from this Tier B analysis (non-codebook label)",
+   "decision": "Decision 7"
+  }
+ ],
+ "confusion": {
+  "R001": {
+   "variable": "Study_Role",
+   "cats": [
+    "Primary",
+    "Secondary",
+    "Conceptual"
+   ],
+   "matrix": [
+    [
+     19,
+     0,
+     0
+    ],
+    [
+     0,
+     12,
+     0
+    ],
+    [
+     0,
+     0,
+     5
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R002": {
+   "variable": "Limitation_Theme: Deployment-cost-infrastructure",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     25,
+     0
+    ],
+    [
+     1,
+     7
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R003": {
+   "variable": "Limitation_Theme: Ethics-governance-access",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     27,
+     0
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R004": {
+   "variable": "Limitation_Theme: Evaluation-design",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     20,
+     2
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R006": {
+   "variable": "Limitation_Theme: Not-reported",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     24,
+     0
+    ],
+    [
+     0,
+     9
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R008": {
+   "variable": "Limitation_Theme: Review-method",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     27,
+     0
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R009": {
+   "variable": "Limitation_Theme: Sample-generalizability",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     22,
+     0
+    ],
+    [
+     0,
+     11
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R010": {
+   "variable": "Limitation_Theme: Technical-performance-capability",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     26,
+     0
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R011": {
+   "variable": "Future_Theme: Deployment-integration-standards",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     26,
+     0
+    ],
+    [
+     0,
+     7
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R012": {
+   "variable": "Future_Theme: Ethics-governance-inclusion",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     16,
+     1
+    ],
+    [
+     2,
+     14
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R013": {
+   "variable": "Future_Theme: Evaluation-expansion",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     16,
+     0
+    ],
+    [
+     1,
+     16
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R014": {
+   "variable": "Future_Theme: Not-reported",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     30,
+     0
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R015": {
+   "variable": "Future_Theme: Pedagogical-design",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     23,
+     1
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R017": {
+   "variable": "Future_Theme: Scope-extension",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     22,
+     0
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R018": {
+   "variable": "Future_Theme: Technical-enhancement",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     13,
+     1
+    ],
+    [
+     0,
+     19
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R019": {
+   "variable": "Evidence_Grade",
+   "cats": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "matrix": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     8,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     6
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R020": {
+   "variable": "Capability_Evidence",
+   "cats": [
+    "Mentioned",
+    "Implemented",
+    "Technically-validated",
+    "User-tested"
+   ],
+   "matrix": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     14
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R021": {
+   "variable": "Closed_Loop",
+   "cats": [
+    "No",
+    "Partial",
+    "Full"
+   ],
+   "matrix": [
+    [
+     8,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     7
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R022": {
+   "variable": "Agentic_Level",
+   "cats": [
+    "None",
+    "Conversational-only",
+    "Agentic"
+   ],
+   "matrix": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     9,
+     0
+    ],
+    [
+     0,
+     0,
+     7
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R023": {
+   "variable": "Multimodal",
+   "cats": [
+    "N/A",
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     13,
+     0
+    ],
+    [
+     0,
+     0,
+     5
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R024": {
+   "variable": "Multimodal (companion, N/A removed)",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     13,
+     0
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R025": {
+   "variable": "Theory_Grounding",
+   "cats": [
+    "Cited-only",
+    "Integrated",
+    "None"
+   ],
+   "matrix": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     12,
+     0
+    ],
+    [
+     0,
+     0,
+     5
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R026": {
+   "variable": "Claim_Supported",
+   "cats": [
+    "No-claim",
+    "Not-supported",
+    "Partially",
+    "Supported"
+   ],
+   "matrix": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     4
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R027": {
+   "variable": "Eval_Design",
+   "cats": [
+    "Control-comparison",
+    "Randomized",
+    "Single-group"
+   ],
+   "matrix": [
+    [
+     9,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     8
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R028": {
+   "variable": "Comparison_Type",
+   "cats": [
+    "No-comparison",
+    "Vs-AI-non-immersive",
+    "Vs-non-AI-immersive",
+    "Vs-other-AI-system",
+    "Vs-traditional-instruction"
+   ],
+   "matrix": [
+    [
+     7,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R029": {
+   "variable": "Domain",
+   "cats": [
+    "Arts",
+    "General",
+    "Healthcare",
+    "Language",
+    "Non-educational",
+    "STEM",
+    "Teacher-education"
+   ],
+   "matrix": [
+    [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     4,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R030": {
+   "variable": "Edu_Level",
+   "cats": [
+    "Higher-ed",
+    "K-12",
+    "N/A",
+    "Not-reported"
+   ],
+   "matrix": [
+    [
+     13,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R031": {
+   "variable": "Edu_Level (companion, N/A removed)",
+   "cats": [
+    "Higher-ed",
+    "K-12",
+    "Not-reported"
+   ],
+   "matrix": [
+    [
+     13,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     4
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R032": {
+   "variable": "Arch_Pattern (groups)",
+   "cats": [
+    "Adaptive tutoring",
+    "Conversational avatar",
+    "Generative or multimodal pipeline",
+    "N/A",
+    "Other / not reported",
+    "Platform or framework",
+    "Retrieval / memory agent"
+   ],
+   "matrix": [
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R033": {
+   "variable": "Arch_Pattern (companion, N/A removed)",
+   "cats": [
+    "Adaptive tutoring",
+    "Conversational avatar",
+    "Generative or multimodal pipeline",
+    "Other / not reported",
+    "Platform or framework",
+    "Retrieval / memory agent"
+   ],
+   "matrix": [
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     5,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R034": {
+   "variable": "Instructional_Role (groups)",
+   "cats": [
+    "Content and assessment",
+    "N/A",
+    "Partner",
+    "Technical / other",
+    "Tutoring and mentoring"
+   ],
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     12
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R035": {
+   "variable": "Instructional_Role (companion, N/A removed)",
+   "cats": [
+    "Content and assessment",
+    "Partner",
+    "Technical / other",
+    "Tutoring and mentoring"
+   ],
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     12
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R036": {
+   "variable": "GenAI_Type: LLM-text",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     5,
+     0
+    ],
+    [
+     0,
+     11
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R037": {
+   "variable": "GenAI_Type: Speech-synthesis",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     12,
+     0
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R038": {
+   "variable": "GenAI_Type: None",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     11,
+     0
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R039": {
+   "variable": "Eval_Type: Usability-perception",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     2,
+     2
+    ],
+    [
+     0,
+     14
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R040": {
+   "variable": "Eval_Type: Qualitative",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     11,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R041": {
+   "variable": "Eval_Type: Technical",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     10,
+     0
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "c1_rows": true
+  },
+  "R042": {
+   "variable": "Eval_Type: Learning-outcome",
+   "cats": [
+    "No",
+    "Yes"
+   ],
+   "matrix": [
+    [
+     11,
+     1
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "c1_rows": true
+  }
+ },
+ "disagreements": [
+  {
+   "paper_id": "C23",
+   "variable": "Limitation_Theme: Deployment-cost-infrastructure",
+   "coder1": "Yes",
+   "coder2": "No",
+   "coder2_original": "Sample-generalizability; Evaluation-design; Technical-performance-capability",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "C23",
+   "variable": "Limitation_Theme: Ethics-governance-access",
+   "coder1": "Yes",
+   "coder2": "No",
+   "coder2_original": "Sample-generalizability; Evaluation-design; Technical-performance-capability",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "S97",
+   "variable": "Limitation_Theme: Evaluation-design",
+   "coder1": "Yes",
+   "coder2": "No",
+   "coder2_original": "Review-method",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "C82",
+   "variable": "Limitation_Theme: Evaluation-design",
+   "coder1": "No",
+   "coder2": "Yes",
+   "coder2_original": "Sample-generalizability; Evaluation-design",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "C23",
+   "variable": "Limitation_Theme: Evaluation-design",
+   "coder1": "No",
+   "coder2": "Yes",
+   "coder2_original": "Sample-generalizability; Evaluation-design; Technical-performance-capability",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "S83",
+   "variable": "Limitation_Theme: Pedagogical-design-content",
+   "coder1": "No",
+   "coder2": "Yes",
+   "coder2_original": "Evaluation-design; Sample-generalizability; Pedagogical-design-content",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "S83",
+   "variable": "Limitation_Theme: Technical-performance-capability",
+   "coder1": "Yes",
+   "coder2": "No",
+   "coder2_original": "Evaluation-design; Sample-generalizability; Pedagogical-design-content",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "S97",
+   "variable": "Future_Theme: Ethics-governance-inclusion",
+   "coder1": "Yes",
+   "coder2": "No",
+   "coder2_original": "Evaluation-expansion; Review-and-theory-development; Technical-enhancement",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "S39",
+   "variable": "Future_Theme: Ethics-governance-inclusion",
+   "coder1": "Yes",
+   "coder2": "No",
+   "coder2_original": "Technical-enhancement; Pedagogical-design; Scope-extension",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Future_Theme: Ethics-governance-inclusion",
+   "coder1": "No",
+   "coder2": "Yes",
+   "coder2_original": "Ethics-governance-inclusion",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Future_Theme: Evaluation-expansion",
+   "coder1": "Yes",
+   "coder2": "No",
+   "coder2_original": "Ethics-governance-inclusion",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "S39",
+   "variable": "Future_Theme: Pedagogical-design",
+   "coder1": "No",
+   "coder2": "Yes",
+   "coder2_original": "Technical-enhancement; Pedagogical-design; Scope-extension",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "C35",
+   "variable": "Future_Theme: Pedagogical-design",
+   "coder1": "Yes",
+   "coder2": "No",
+   "coder2_original": "Evaluation-expansion; Technical-enhancement; Ethics-governance-inclusion",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Future_Theme: Scope-extension",
+   "coder1": "Yes",
+   "coder2": "No",
+   "coder2_original": "Ethics-governance-inclusion",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "S97",
+   "variable": "Future_Theme: Technical-enhancement",
+   "coder1": "No",
+   "coder2": "Yes",
+   "coder2_original": "Evaluation-expansion; Review-and-theory-development; Technical-enhancement",
+   "type": "Theme label presence disagreement",
+   "tier": "A",
+   "kind": "theme"
+  },
+  {
+   "paper_id": "C20",
+   "variable": "Evidence_Grade",
+   "coder1": "E2",
+   "coder2": "N/A",
+   "coder2_original": "N/A",
+   "type": "N/A vs value (applicability)",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S49",
+   "variable": "Capability_Evidence",
+   "coder1": "Demonstrated",
+   "coder2": "Technically-validated",
+   "coder2_original": "Technically-validated",
+   "type": "Non-codebook / invalid label",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Capability_Evidence",
+   "coder1": "User-tested",
+   "coder2": "N/A",
+   "coder2_original": "N/A",
+   "type": "N/A vs value (applicability)",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "C81",
+   "variable": "Closed_Loop",
+   "coder1": "No",
+   "coder2": "Nio",
+   "coder2_original": "Nio",
+   "type": "Non-codebook / invalid label",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Closed_Loop",
+   "coder1": "No",
+   "coder2": "N/A",
+   "coder2_original": "N/A",
+   "type": "N/A vs value (applicability)",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Agentic_Level",
+   "coder1": "Conversational-only",
+   "coder2": "N/A",
+   "coder2_original": "N/A",
+   "type": "N/A vs value (applicability)",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S62",
+   "variable": "Agentic_Level",
+   "coder1": "None",
+   "coder2": "Non-agentic",
+   "coder2_original": "Non-agentic",
+   "type": "Non-codebook / invalid label",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Multimodal",
+   "coder1": "No",
+   "coder2": "N/A",
+   "coder2_original": "N/A",
+   "type": "N/A vs value (applicability)",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S49",
+   "variable": "Theory_Grounding",
+   "coder1": "Dual-process-theory; Neuro-symbolic-AI",
+   "coder2": "None",
+   "coder2_original": "None",
+   "type": "Non-codebook / invalid label",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S49",
+   "variable": "Claim_Supported",
+   "coder1": "Supported",
+   "coder2": "No-claim",
+   "coder2_original": "No-claim",
+   "type": "Substantive disagreement",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Claim_Supported",
+   "coder1": "Not-supported",
+   "coder2": "Partially",
+   "coder2_original": "Partially",
+   "type": "Substantive disagreement",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S49",
+   "variable": "Eval_Design",
+   "coder1": "Comparative-benchmark",
+   "coder2": "Single-group",
+   "coder2_original": "Single-group",
+   "type": "Non-codebook / invalid label",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S49",
+   "variable": "Comparison_Type",
+   "coder1": "Vs-other-AI-system",
+   "coder2": "Single-group",
+   "coder2_original": "Single-group",
+   "type": "Non-codebook / invalid label",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S83",
+   "variable": "Comparison_Type",
+   "coder1": "Vs-other-AI-system",
+   "coder2": "Vs-AI-non-immersive",
+   "coder2_original": "Vs-AI-non-immersive",
+   "type": "Substantive disagreement",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S66",
+   "variable": "Comparison_Type",
+   "coder1": "No-comparison",
+   "coder2": "Vs-other-AI-system",
+   "coder2_original": "Vs-other-AI-system",
+   "type": "Substantive disagreement",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S49",
+   "variable": "Domain",
+   "coder1": "Multi-domain (Legal; Economic; Spatial)",
+   "coder2": "Non-educational",
+   "coder2_original": "Non-educational",
+   "type": "Non-codebook / invalid label",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "C73",
+   "variable": "Domain",
+   "coder1": "STEM",
+   "coder2": "General",
+   "coder2_original": "General",
+   "type": "Substantive disagreement",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S49",
+   "variable": "Edu_Level",
+   "coder1": "N/A",
+   "coder2": "Not-reported",
+   "coder2_original": "Not-reported",
+   "type": "N/A vs value (applicability)",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S49",
+   "variable": "Arch_Pattern",
+   "coder1": "Neuro-symbolic-multi-agent-blockchain",
+   "coder2": "Multi-agent",
+   "coder2_original": "Multi-agent",
+   "type": "Non-codebook / invalid label",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S83",
+   "variable": "Arch_Pattern",
+   "coder1": "Other",
+   "coder2": "Service-platform-architecture",
+   "coder2_original": "Service-platform-architecture",
+   "type": "Substantive disagreement (after collapse)",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Arch_Pattern",
+   "coder1": "Generative-content-pipeline",
+   "coder2": "N/A",
+   "coder2_original": "N/A",
+   "type": "N/A vs value (applicability)",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S49",
+   "variable": "Instructional_Role",
+   "coder1": "N/A",
+   "coder2": "Non-instructional-technical",
+   "coder2_original": "Non-instructional-technical",
+   "type": "N/A vs value (applicability)",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "C81",
+   "variable": "Instructional_Role",
+   "coder1": "Content-generator",
+   "coder2": "Tutor",
+   "coder2_original": "Tutor",
+   "type": "Substantive disagreement (after collapse)",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S49",
+   "variable": "GenAI_Type",
+   "coder1": "LLM",
+   "coder2": "LLM-text",
+   "coder2_original": "LLM-text",
+   "type": "Non-codebook label (excluded, Decision 7)",
+   "tier": "B",
+   "kind": "multi"
+  },
+  {
+   "paper_id": "S92",
+   "variable": "GenAI_Type",
+   "coder1": "LLM-text",
+   "coder2": "N/A",
+   "coder2_original": "N/A",
+   "type": "N/A vs value (applicability)",
+   "tier": "B",
+   "kind": "multi"
+  },
+  {
+   "paper_id": "S62",
+   "variable": "GenAI_Type",
+   "coder1": "None",
+   "coder2": "Non-generative-AI",
+   "coder2_original": "Non-generative-AI",
+   "type": "Non-codebook / invalid label",
+   "tier": "B",
+   "kind": "multi"
+  },
+  {
+   "paper_id": "S49",
+   "variable": "Eval_Type",
+   "coder1": "Quantitative",
+   "coder2": "Technical",
+   "coder2_original": "Technical",
+   "type": "Non-codebook label (excluded, Decision 7)",
+   "tier": "B",
+   "kind": "multi"
+  },
+  {
+   "paper_id": "C82",
+   "variable": "Eval_Type",
+   "coder1": "Technical; Usability-perception",
+   "coder2": "Learning-outcome; Usability-perception",
+   "coder2_original": "Learning-outcome; Usability-perception",
+   "type": "Label-set difference",
+   "tier": "B",
+   "kind": "multi"
+  },
+  {
+   "paper_id": "S83",
+   "variable": "Eval_Type",
+   "coder1": "Qualitative; Learning-outcome",
+   "coder2": "Usability-perception; Qualitative; Learning-outcome",
+   "coder2_original": "Usability-perception; Qualitative; Learning-outcome",
+   "type": "Label-set difference",
+   "tier": "B",
+   "kind": "multi"
+  },
+  {
+   "paper_id": "C2",
+   "variable": "Eval_Type",
+   "coder1": "Usability-perception; Qualitative",
+   "coder2": "Usability-perception",
+   "coder2_original": "Usability-perception",
+   "type": "Label-set difference",
+   "tier": "B",
+   "kind": "multi"
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Eval_Type",
+   "coder1": "Usability-perception",
+   "coder2": "Usability-perception; Qualitative",
+   "coder2_original": "Usability-perception; Qualitative",
+   "type": "Label-set difference",
+   "tier": "B",
+   "kind": "multi"
+  },
+  {
+   "paper_id": "C13",
+   "variable": "Eval_Type",
+   "coder1": "Learning-outcome; Usability-perception; Qualitative",
+   "coder2": "Learning-outcome; Usability-perception",
+   "coder2_original": "Learning-outcome; Usability-perception",
+   "type": "Label-set difference",
+   "tier": "B",
+   "kind": "multi"
+  },
+  {
+   "paper_id": "C69",
+   "variable": "Eval_Type",
+   "coder1": "Technical",
+   "coder2": "Technical; Usability-perception",
+   "coder2_original": "Technical; Usability-perception",
+   "type": "Label-set difference",
+   "tier": "B",
+   "kind": "multi"
+  },
+  {
+   "paper_id": "C23",
+   "variable": "Eval_Type",
+   "coder1": "Technical; Usability-perception; Learning-outcome",
+   "coder2": "Learning-outcome; Usability-perception",
+   "coder2_original": "Learning-outcome; Usability-perception",
+   "type": "Label-set difference",
+   "tier": "B",
+   "kind": "multi"
+  },
+  {
+   "paper_id": "C81",
+   "variable": "Q5_Limitations",
+   "coder1": "0",
+   "coder2": "1",
+   "coder2_original": "1",
+   "type": "Binary item disagreement",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Q5_Limitations",
+   "coder1": "0",
+   "coder2": "1",
+   "coder2_original": "1",
+   "type": "Binary item disagreement",
+   "tier": "B",
+   "kind": "single"
+  },
+  {
+   "paper_id": "S62",
+   "variable": "Q5_Limitations",
+   "coder1": "0",
+   "coder2": "1",
+   "coder2_original": "1",
+   "type": "Binary item disagreement",
+   "tier": "B",
+   "kind": "single"
+  }
+ ],
+ "applicability": [
+  {
+   "paper_id": "S92",
+   "variable": "GenAI_Type",
+   "coder1": "LLM-text",
+   "coder2": "N/A",
+   "determination": "Applicable",
+   "rationale": "Codebook GenAI_Type: LLM-text = a large language model generates text. ChatGPT-3.5 generated exercises (PDF p.4). N/A is not a GenAI_Type codebook value.",
+   "treatment": "Not structural non-applicability: pair NOT excluded as inapplicable; per-label kappas leave the pair out because N/A is not a label judgement (not absence).",
+   "evidence": "PDF p.4 (printed p.37): four lessons with 3D models and two lessons with 360-degree images; ChatGPT-3.5 used in two lessons to generate language exercises (Fig. 1 shows prompt/exercise); PDF p.5 (printed p.38): foreign students invited as beta testers, 8 of 25 present opted in, functionality/content validity evaluated, progress monitored via interactions, planned class divisions of the actual experiment not carried out; PDF p.3 (printed p.36): EON-XR assistant described."
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Multimodal",
+   "coder1": "No",
+   "coder2": "N/A",
+   "determination": "Applicable",
+   "rationale": "The GenAI component (ChatGPT prompt and output) is textual (PDF p.4); the surrounding XR platform's media do not by themselves make the GenAI model multimodal. A Yes/No judgement is possible.",
+   "treatment": "Not structural non-applicability; N/A kept as distinct literal response in primary kappa; companion row removes it.",
+   "evidence": "PDF p.4 (printed p.37): four lessons with 3D models and two lessons with 360-degree images; ChatGPT-3.5 used in two lessons to generate language exercises (Fig. 1 shows prompt/exercise); PDF p.5 (printed p.38): foreign students invited as beta testers, 8 of 25 present opted in, functionality/content validity evaluated, progress monitored via interactions, planned class divisions of the actual experiment not carried out; PDF p.3 (printed p.36): EON-XR assistant described."
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Agentic_Level",
+   "coder1": "Conversational-only",
+   "coder2": "N/A",
+   "determination": "Applicable",
+   "rationale": "A GenAI component exists, so an Agentic_Level (None / Conversational-only / Agentic) can be assigned; the paper describes ChatGPT generating exercises with no described agentic features. The value itself is not assessed here.",
+   "treatment": "Not structural non-applicability; ordinal: no weight for N/A, pair excluded from weighted kappa, kept in raw record.",
+   "evidence": "PDF p.4 (printed p.37): four lessons with 3D models and two lessons with 360-degree images; ChatGPT-3.5 used in two lessons to generate language exercises (Fig. 1 shows prompt/exercise); PDF p.5 (printed p.38): foreign students invited as beta testers, 8 of 25 present opted in, functionality/content validity evaluated, progress monitored via interactions, planned class divisions of the actual experiment not carried out; PDF p.3 (printed p.36): EON-XR assistant described."
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Capability_Evidence",
+   "coder1": "User-tested",
+   "coder2": "N/A",
+   "determination": "Applicable",
+   "rationale": "Testing is described (PDF p.5: 8 student beta testers evaluating functionality and content validity); a Capability_Evidence level applies. The planned controlled comparison was not carried out.",
+   "treatment": "Not structural non-applicability; ordinal: pair excluded from weighted kappa, kept in raw record.",
+   "evidence": "PDF p.4 (printed p.37): four lessons with 3D models and two lessons with 360-degree images; ChatGPT-3.5 used in two lessons to generate language exercises (Fig. 1 shows prompt/exercise); PDF p.5 (printed p.38): foreign students invited as beta testers, 8 of 25 present opted in, functionality/content validity evaluated, progress monitored via interactions, planned class divisions of the actual experiment not carried out; PDF p.3 (printed p.36): EON-XR assistant described."
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Arch_Pattern",
+   "coder1": "Generative-content-pipeline",
+   "coder2": "N/A",
+   "determination": "Applicable",
+   "rationale": "ChatGPT exercise generation inside the EON-XR course (PDF p.4) is a system component whose pattern can be coded; N/A is not an Arch_Pattern codebook value.",
+   "treatment": "Not structural non-applicability; literal 'N/A' kept as its own group (unmapped) in primary kappa; companion removes it.",
+   "evidence": "PDF p.4 (printed p.37): four lessons with 3D models and two lessons with 360-degree images; ChatGPT-3.5 used in two lessons to generate language exercises (Fig. 1 shows prompt/exercise); PDF p.5 (printed p.38): foreign students invited as beta testers, 8 of 25 present opted in, functionality/content validity evaluated, progress monitored via interactions, planned class divisions of the actual experiment not carried out; PDF p.3 (printed p.36): EON-XR assistant described."
+  },
+  {
+   "paper_id": "S92",
+   "variable": "Closed_Loop",
+   "coder1": "No",
+   "coder2": "N/A",
+   "determination": "Applicable",
+   "rationale": "A system with a GenAI component exists; Closed_Loop (No / Partial / Full / Unclear) can be assigned. The digest and PDF text do not describe a perceive-adapt loop; the value itself is not assessed here.",
+   "treatment": "Not structural non-applicability; ordinal: pair excluded from weighted kappa, kept in raw record.",
+   "evidence": "PDF p.4 (printed p.37): four lessons with 3D models and two lessons with 360-degree images; ChatGPT-3.5 used in two lessons to generate language exercises (Fig. 1 shows prompt/exercise); PDF p.5 (printed p.38): foreign students invited as beta testers, 8 of 25 present opted in, functionality/content validity evaluated, progress monitored via interactions, planned class divisions of the actual experiment not carried out; PDF p.3 (printed p.36): EON-XR assistant described."
+  },
+  {
+   "paper_id": "C20",
+   "variable": "Evidence_Grade",
+   "coder1": "E2",
+   "coder2": "N/A",
+   "determination": "Applicable (codebook has no N/A grade)",
+   "rationale": "The paper reports a simulation-based comparative participant study (PDF pp.4-5). Evidence_Grade is a separate scale from Capability_Evidence. Control-comparison alone does not establish User-tested or a higher grade (researcher decision). The E-grade definitions are learner/teacher-based while the participants are airport passengers: a codebook-definition question is logged, not resolved.",
+   "treatment": "Not structural non-applicability; ordinal: pair excluded from weighted kappa; kept in raw record. Both original values preserved.",
+   "evidence": "PDF p.4 (printed p.29) Sec. 5.1: 60 subjects, Group A (traditional terminal) / Group B (immersive terminal), 30 each, Unity 3D simulation, BIM-based Daxing airport environment, HRV/eye-tracking and questionnaires; PDF p.5 (printed p.30): Table 3 comparisons; the text layer of PDF p.5 does not expose the Figure 2 data-source statement (n=1000 per researcher digest, not re-verified here). No real-world deployment data found in the text layer (terms 'real-world/real world' absent)."
+  },
+  {
+   "paper_id": "S49",
+   "variable": "Instructional_Role",
+   "coder1": "N/A",
+   "coder2": "Non-instructional-technical",
+   "determination": "Applicable",
+   "rationale": "The codebook value Non-instructional-technical covers an AI technical component with no teaching function, which matches the paper (PDF pp.1, 8, 17 and the full-text search). Coder 1's N/A is a distinct response and is not equated with it.",
+   "treatment": "Not structural non-applicability; Plan collapse map: Coder 2 -> 'Technical / other'; Coder 1 N/A stays unmapped literal 'N/A'.",
+   "evidence": "PDF p.1 abstract: LLM 'System 1', symbolic logic 'System 2', decentralized multi-blockchain memory; PDF p.8 Fig. 1 cognitive loop and timing tables; PDF p.17: HotpotQA (113k Wikipedia QA), CPU-based Ollama/DeepSeek comparison, 54.0% exact match, 30 tasks. Full-text search of all 23 pages: no occurrence of education, student, teaching, instruction or learner."
+  },
+  {
+   "paper_id": "S49",
+   "variable": "Edu_Level",
+   "coder1": "N/A",
+   "coder2": "Not-reported",
+   "determination": "Applicable",
+   "rationale": "Codebook Edu_Level: Not-reported = level not stated. The paper reports no learner population or education level (full-text search). N/A, Not-reported and None are distinct.",
+   "treatment": "Not structural non-applicability; literal 'N/A' kept as its own category in primary kappa; companion removes it.",
+   "evidence": "PDF p.1 abstract: LLM 'System 1', symbolic logic 'System 2', decentralized multi-blockchain memory; PDF p.8 Fig. 1 cognitive loop and timing tables; PDF p.17: HotpotQA (113k Wikipedia QA), CPU-based Ollama/DeepSeek comparison, 54.0% exact match, 30 tasks. Full-text search of all 23 pages: no occurrence of education, student, teaching, instruction or learner."
+  }
+ ],
+ "sensitivity": {
+  "coder1_value": "Demonstrated",
+  "coder2_value": "Technically-validated",
+  "primary_n": 17,
+  "primary_kappa": 1.0,
+  "scenarios": [
+   {
+    "scenario": "Hypothetical: Coder 1 'Demonstrated' placed at Mentioned",
+    "position": "Mentioned",
+    "n": 18,
+    "pct": 94.44,
+    "kappa": 0.7568,
+    "lo": 0.4857,
+    "hi": 1.0,
+    "valid": 1981,
+    "undefined": 19,
+    "undef_pct": 0.95,
+    "stability": "Generally stable (<=10% undefined)"
+   },
+   {
+    "scenario": "Hypothetical: Coder 1 'Demonstrated' placed at Implemented",
+    "position": "Implemented",
+    "n": 18,
+    "pct": 94.44,
+    "kappa": 0.8615,
+    "lo": 0.6538,
+    "hi": 1.0,
+    "valid": 1980,
+    "undefined": 20,
+    "undef_pct": 1.0,
+    "stability": "Generally stable (<=10% undefined)"
+   },
+   {
+    "scenario": "Hypothetical: Coder 1 'Demonstrated' placed at Technically-validated",
+    "position": "Technically-validated",
+    "n": 18,
+    "pct": 100.0,
+    "kappa": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "valid": 1974,
+    "undefined": 26,
+    "undef_pct": 1.3,
+    "stability": "Generally stable (<=10% undefined)"
+   },
+   {
+    "scenario": "Hypothetical: Coder 1 'Demonstrated' placed at User-tested",
+    "position": "User-tested",
+    "n": 18,
+    "pct": 94.44,
+    "kappa": 0.8235,
+    "lo": 0.0,
+    "hi": 1.0,
+    "valid": 1981,
+    "undefined": 19,
+    "undef_pct": 0.95,
+    "stability": "Generally stable (<=10% undefined)"
+   }
+  ],
+  "kappa_min": 0.7568,
+  "kappa_max": 1.0,
+  "note": "Hypothetical supplementary sensitivity bounds only; these are not codebook mappings and the original 'Demonstrated' value is unchanged."
+ },
+ "classification": [
+  {
+   "variable": "Study_Role",
+   "tier": "A",
+   "papers": "All 36",
+   "plan_type": "Nominal (3)",
+   "plan_statistic": "Cohen's kappa + 95% CI + % agreement",
+   "plan_categories": "Primary, Secondary, Conceptual",
+   "plan_note": "The gate for every other field",
+   "analysis_treatment": "Cohen's kappa"
+  },
+  {
+   "variable": "Limitation_Theme",
+   "tier": "A",
+   "papers": "All 36",
+   "plan_type": "Multi-label",
+   "plan_statistic": "Kappa per theme (yes/no) + % agreement",
+   "plan_categories": "8 themes + Not-reported",
+   "plan_note": "Themes with < 3 positives: % agreement only",
+   "analysis_treatment": "Per-label yes/no kappa (sparse labels: % agreement only)"
+  },
+  {
+   "variable": "Future_Theme",
+   "tier": "A",
+   "papers": "All 36",
+   "plan_type": "Multi-label",
+   "plan_statistic": "Kappa per theme (yes/no) + % agreement",
+   "plan_categories": "7 themes + Not-reported",
+   "plan_note": "As above",
+   "analysis_treatment": "Per-label yes/no kappa (sparse labels: % agreement only)"
+  },
+  {
+   "variable": "Evidence_Grade",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Ordinal",
+   "plan_statistic": "Linear-weighted kappa + 95% CI + % agreement",
+   "plan_categories": "E0 < E1 < E2 < E3 < E4",
+   "plan_note": null,
+   "analysis_treatment": "Linear-weighted kappa"
+  },
+  {
+   "variable": "Capability_Evidence",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Ordinal",
+   "plan_statistic": "Linear-weighted kappa + 95% CI + % agreement",
+   "plan_categories": "Mentioned < Implemented < Technically-validated < User-tested",
+   "plan_note": null,
+   "analysis_treatment": "Linear-weighted kappa"
+  },
+  {
+   "variable": "Closed_Loop",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Ordinal",
+   "plan_statistic": "Linear-weighted kappa + 95% CI + % agreement",
+   "plan_categories": "No < Partial < Full (Unclear = missing)",
+   "plan_note": null,
+   "analysis_treatment": "Linear-weighted kappa"
+  },
+  {
+   "variable": "Agentic_Level",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Ordinal",
+   "plan_statistic": "Linear-weighted kappa + 95% CI + % agreement",
+   "plan_categories": "None < Conversational-only < Agentic (Unclear = missing)",
+   "plan_note": null,
+   "analysis_treatment": "Linear-weighted kappa"
+  },
+  {
+   "variable": "Multimodal",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Nominal",
+   "plan_statistic": "Cohen's kappa + 95% CI + % agreement",
+   "plan_categories": "Yes, No (Unclear = missing)",
+   "plan_note": null,
+   "analysis_treatment": "Cohen's kappa"
+  },
+  {
+   "variable": "Theory_Grounding",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Nominal",
+   "plan_statistic": "Cohen's kappa + 95% CI + % agreement",
+   "plan_categories": "Integrated, Cited-only, None",
+   "plan_note": null,
+   "analysis_treatment": "Cohen's kappa"
+  },
+  {
+   "variable": "Claim_Supported",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Nominal",
+   "plan_statistic": "Cohen's kappa + 95% CI + % agreement",
+   "plan_categories": "Supported, Partially, Not-supported, No-claim",
+   "plan_note": null,
+   "analysis_treatment": "Cohen's kappa"
+  },
+  {
+   "variable": "Eval_Design",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Nominal",
+   "plan_statistic": "Cohen's kappa + 95% CI + % agreement",
+   "plan_categories": "No-evaluation, Single-group, Pre-post, Control-comparison, Randomized, Longitudinal",
+   "plan_note": null,
+   "analysis_treatment": "Cohen's kappa"
+  },
+  {
+   "variable": "Comparison_Type",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Nominal",
+   "plan_statistic": "Cohen's kappa + 95% CI + % agreement",
+   "plan_categories": "No-comparison, Vs-traditional-instruction, Vs-non-AI-immersive, Vs-AI-non-immersive, Vs-other-AI-system, Multiple",
+   "plan_note": null,
+   "analysis_treatment": "Cohen's kappa"
+  },
+  {
+   "variable": "Domain",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Nominal",
+   "plan_statistic": "Cohen's kappa + 95% CI + % agreement",
+   "plan_categories": "STEM, Healthcare, Language, Teacher-education, Arts, Engineering, General, Non-educational, Other",
+   "plan_note": "Many categories: expect unstable kappa; report frequencies",
+   "analysis_treatment": "Cohen's kappa"
+  },
+  {
+   "variable": "Edu_Level",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Nominal",
+   "plan_statistic": "Cohen's kappa + 95% CI + % agreement",
+   "plan_categories": "K-12, Higher-ed, Vocational, Professional, Not-reported",
+   "plan_note": null,
+   "analysis_treatment": "Cohen's kappa"
+  },
+  {
+   "variable": "Arch_Pattern",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Nominal",
+   "plan_statistic": "Cohen's kappa + 95% CI + % agreement",
+   "plan_categories": "7 groups (Collapse_Maps)",
+   "plan_note": "Coded with the full codebook values, compared on groups",
+   "analysis_treatment": "Cohen's kappa"
+  },
+  {
+   "variable": "Instructional_Role",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Nominal",
+   "plan_statistic": "Cohen's kappa + 95% CI + % agreement",
+   "plan_categories": "4 groups (Collapse_Maps)",
+   "plan_note": "Coded with the full codebook values, compared on groups",
+   "analysis_treatment": "Cohen's kappa"
+  },
+  {
+   "variable": "GenAI_Type",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Multi-label",
+   "plan_statistic": "Kappa per label (yes/no)",
+   "plan_categories": "LLM-text, Speech-synthesis, None",
+   "plan_note": "Main labels only",
+   "analysis_treatment": "Per-label yes/no kappa (sparse labels: % agreement only)"
+  },
+  {
+   "variable": "Eval_Type",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Multi-label",
+   "plan_statistic": "Kappa per label (yes/no)",
+   "plan_categories": "Usability-perception, Qualitative, Technical, Learning-outcome",
+   "plan_note": null,
+   "analysis_treatment": "Per-label yes/no kappa (sparse labels: % agreement only)"
+  },
+  {
+   "variable": "Q1_Aim",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Binary",
+   "plan_statistic": "% agreement only (AC1/PABAK optional)",
+   "plan_categories": "1, 0",
+   "plan_note": "Near-ceiling prevalence",
+   "analysis_treatment": "% agreement only"
+  },
+  {
+   "variable": "Q2_Sample",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Binary",
+   "plan_statistic": "% agreement only (AC1/PABAK optional)",
+   "plan_categories": "1, 0",
+   "plan_note": "Near-ceiling prevalence",
+   "analysis_treatment": "% agreement only"
+  },
+  {
+   "variable": "Q3_Instrument",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Binary",
+   "plan_statistic": "% agreement only (AC1/PABAK optional)",
+   "plan_categories": "1, 0",
+   "plan_note": "Near-ceiling prevalence",
+   "analysis_treatment": "% agreement only"
+  },
+  {
+   "variable": "Q4_Comparison",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Binary",
+   "plan_statistic": "% agreement only (AC1/PABAK optional)",
+   "plan_categories": "1, 0",
+   "plan_note": "Near-ceiling prevalence",
+   "analysis_treatment": "% agreement only"
+  },
+  {
+   "variable": "Q5_Limitations",
+   "tier": "B",
+   "papers": "19 Primary",
+   "plan_type": "Binary",
+   "plan_statistic": "% agreement only (AC1/PABAK optional)",
+   "plan_categories": "1, 0",
+   "plan_note": "Near-ceiling prevalence",
+   "analysis_treatment": "% agreement only"
+  },
+  {
+   "variable": "Agentic yes/no (derived)",
+   "tier": "-",
+   "papers": "sampling frame",
+   "plan_type": "Derived",
+   "plan_statistic": "not analysed",
+   "plan_categories": "",
+   "plan_note": "Only describes the sampling-frame stratification; original Agentic_Level categories are analysed.",
+   "analysis_treatment": "Not used in reliability statistics"
+  }
+ ],
+ "summary": {
+  "records": 47,
+  "primary_records": 43,
+  "companion_records": 4,
+  "weighted": 4,
+  "cohen_nominal_variable": 10,
+  "per_label_kappa": 21,
+  "pct_only_sparse": 3,
+  "pct_only_plan": 5,
+  "undefined_kappa": 0,
+  "total_undefined_reps": 251,
+  "total_requested_reps": 78000,
+  "rows_with_undefined_reps": 17,
+  "exclusions": 26,
+  "theme_straddle": [],
+  "multi_straddle": []
+ },
+ "collapse_maps": {
+  "Arch_Pattern": {
+   "LLM-avatar": "Conversational avatar",
+   "Retrieval-memory-agent": "Retrieval / memory agent",
+   "Multi-agent": "Multi-agent",
+   "Adaptive-tutor-with-learner-model": "Adaptive tutoring",
+   "Generative-content-pipeline": "Generative or multimodal pipeline",
+   "Multimodal-model-pipeline": "Generative or multimodal pipeline",
+   "Service-platform-architecture": "Platform or framework",
+   "Pedagogical-framework": "Platform or framework",
+   "Other": "Other / not reported",
+   "Not-reported": "Other / not reported"
+  },
+  "Instructional_Role": {
+   "Tutor": "Tutoring and mentoring",
+   "Mentor": "Tutoring and mentoring",
+   "Collaborator": "Partner",
+   "Simulation-partner": "Partner",
+   "Content-generator": "Content and assessment",
+   "Assessor": "Content and assessment",
+   "Non-instructional-technical": "Technical / other",
+   "Other": "Technical / other"
+  }
+ },
+ "template": [
+  "Study_Role",
+  "Limitation_Theme: Evaluation-design",
+  "Limitation_Theme: Sample-generalizability",
+  "Limitation_Theme: Review-method",
+  "Limitation_Theme: Technical-performance-capability",
+  "Limitation_Theme: Human-factors-usability",
+  "Limitation_Theme: Pedagogical-design-content",
+  "Limitation_Theme: Ethics-governance-access",
+  "Limitation_Theme: Deployment-cost-infrastructure",
+  "Limitation_Theme: Not-reported",
+  "Future_Theme: Evaluation-expansion",
+  "Future_Theme: Scope-extension",
+  "Future_Theme: Technical-enhancement",
+  "Future_Theme: Pedagogical-design",
+  "Future_Theme: Ethics-governance-inclusion",
+  "Future_Theme: Deployment-integration-standards",
+  "Future_Theme: Review-and-theory-development",
+  "Future_Theme: Not-reported",
+  "Evidence_Grade",
+  "Capability_Evidence",
+  "Closed_Loop",
+  "Agentic_Level",
+  "Multimodal",
+  "Theory_Grounding",
+  "Claim_Supported",
+  "Eval_Design",
+  "Comparison_Type",
+  "Domain",
+  "Edu_Level",
+  "Arch_Pattern",
+  "Instructional_Role",
+  "GenAI_Type: LLM-text",
+  "GenAI_Type: Speech-synthesis",
+  "GenAI_Type: None",
+  "Eval_Type: Usability-perception",
+  "Eval_Type: Qualitative",
+  "Eval_Type: Technical",
+  "Eval_Type: Learning-outcome",
+  "Q1_Aim",
+  "Q2_Sample",
+  "Q3_Instrument",
+  "Q4_Comparison",
+  "Q5_Limitations"
+ ],
+ "seed": 2026,
+ "nboot": 2000,
+ "environment": {
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "openpyxl": "3.1.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "script_sha256": "d884591c2a99c5f44f8e346e37ae154134519115389eafea2bdeb8b647356dae",
+  "run_utc": "2026-12-12T06:14:20+00:00"
+ },
+ "primary_ids": [
+  "C79",
+  "C20",
+  "S49",
+  "C30",
+  "C81",
+  "C64",
+  "C82",
+  "S83",
+  "C10",
+  "C2",
+  "S92",
+  "S86",
+  "S62",
+  "C13",
+  "S79",
+  "S66",
+  "C73",
+  "C69",
+  "C23"
+ ],
+ "analysis_set_themes": [
+  "C44",
+  "C79",
+  "S97",
+  "C20",
+  "S14",
+  "C39",
+  "S78",
+  "S39",
+  "C30",
+  "C85",
+  "C81",
+  "C64",
+  "C82",
+  "S83",
+  "C21",
+  "C10",
+  "C2",
+  "S92",
+  "S86",
+  "S25",
+  "S62",
+  "C13",
+  "S79",
+  "S66",
+  "S75",
+  "S57",
+  "S46",
+  "S15",
+  "C73",
+  "C69",
+  "C35",
+  "S56",
+  "C23"
+ ],
+ "na_pairs": [
+  [
+   "Evidence_Grade",
+   "C20",
+   "E2",
+   "N/A"
+  ],
+  [
+   "Capability_Evidence",
+   "S92",
+   "User-tested",
+   "N/A"
+  ],
+  [
+   "Closed_Loop",
+   "S92",
+   "No",
+   "N/A"
+  ],
+  [
+   "Agentic_Level",
+   "S92",
+   "Conversational-only",
+   "N/A"
+  ],
+  [
+   "Multimodal",
+   "S92",
+   "No",
+   "N/A"
+  ],
+  [
+   "Edu_Level",
+   "S49",
+   "N/A",
+   "Not-reported"
+  ],
+  [
+   "Arch_Pattern",
+   "S92",
+   "Generative-content-pipeline",
+   "N/A"
+  ],
+  [
+   "Instructional_Role",
+   "S49",
+   "N/A",
+   "Non-instructional-technical"
+  ],
+  [
+   "GenAI_Type",
+   "S92",
+   "LLM-text",
+   "N/A"
+  ]
+ ]
+}
